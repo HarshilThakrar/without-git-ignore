@@ -6,7 +6,7 @@
         $LanguageList = getLanguageList();
     @endphp
     <link rel="stylesheet"
-          href="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.css')}}{{assetVersion()}}"/>
+          href="{{asset('css/tagsinput.css')}}{{assetVersion()}}"/>
 
     {!! generateBreadcrumb() !!}
     <section class="admin-visitor-area up_st_admin_visitor">
@@ -289,13 +289,13 @@
 
 
 
-    <script src="{{asset('public/backend/js/blog_list.js')}}"></script>
+    <script src="{{asset('backend/js/blog_list.js')}}"></script>
 
 @endsection
 
 @push('scripts')
 
-    <script src="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.js')}}"></script>
-    <script src="{{asset('public/js/wordcut.min.js')}}"></script>
-    <script src="{{asset('public/backend/js/summernote-word-count.js')}}"></script>
+    <script src="{{asset('js/tagsinput.js')}}"></script>
+    <script src="{{asset('js/wordcut.min.js')}}"></script>
+    <script src="{{asset('backend/js/summernote-word-count.js')}}"></script>
 @endpush

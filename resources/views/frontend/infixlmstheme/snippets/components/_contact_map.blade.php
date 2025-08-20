@@ -105,7 +105,7 @@
                         <div class="address_lines row">
                             <div class="single_address_line d-flex col-md-6 col-lg-4">
                                 <div class="address_info">
-                                    <img src="{{asset('public/frontend/infixlmstheme/img/svg/location.svg')}}" alt="">
+                                    <img src="{{asset('frontend/infixlmstheme/img/svg/location.svg')}}" alt="">
 
                                     <h4>{{__('frontend.Contact Us')}}</h4>
 
@@ -118,7 +118,7 @@
 
                             <div class="single_address_line d-flex col-md-6 col-lg-4">
                                 <div class="address_info">
-                                    <img src="{{asset('public/frontend/infixlmstheme/img/svg/support_new.svg')}}"
+                                    <img src="{{asset('frontend/infixlmstheme/img/svg/support_new.svg')}}"
                                          alt="">
 
                                     <h4>{{__('frontend.Support Hour')}}</h4>
@@ -131,7 +131,7 @@
                             <div class="single_address_line d-flex col-md-6 col-lg-4">
                                 <div class="address_info">
 
-                                    <img src="{{asset('public/frontend/infixlmstheme/img/svg/address.svg')}}" alt="">
+                                    <img src="{{asset('frontend/infixlmstheme/img/svg/address.svg')}}" alt="">
 
                                     <h4>{{__('frontend.Address')}}</h4>
 

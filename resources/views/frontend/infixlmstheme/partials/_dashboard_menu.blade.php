@@ -71,7 +71,7 @@
                 <li class="notification_open">
                     <a href="#" class="notify_icon">
                         <div class="notify_icon">
-                            <img src="{{asset('/public/frontend/infixlmstheme/')}}/img/svg/bell.svg" alt="">
+                            <img src="{{asset('frontend/infixlmstheme/')}}/img/svg/bell.svg" alt="">
                             {{-- <i class="ti-bell"></i> --}}
                         </div>
 
@@ -123,7 +123,7 @@
                 <li>
                     <a href="{{route('myWishlists')}}">
                         <div class="notify_icon">
-                            <img src="{{asset('/public/frontend/infixlmstheme/')}}/img/svg/heart.svg" alt="">
+                            <img src="{{asset('frontend/infixlmstheme/')}}/img/svg/heart.svg" alt="">
                         </div>
                         @if(totalWhiteList()!=0)
                             <span class="notify_count"></span>
@@ -133,7 +133,7 @@
                 <li>
                     <a href="#" class="cart_store">
                         <div class="notify_icon">
-                            <img class="" src="{{asset('/public/frontend/infixlmstheme/')}}/img/svg/cart.svg" alt="">
+                            <img class="" src="{{asset('frontend/infixlmstheme/')}}/img/svg/cart.svg" alt="">
                         </div>
                         @if(cartItem()!=0)
                             <span class="notify_count "></span>

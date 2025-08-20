@@ -4,7 +4,7 @@
 @endsection
 @section('css')
     <link rel="stylesheet"
-          href="{{ asset('public/frontend/infixlmstheme/plugins/data-table/jquery.dataTables.min.css') }}">
+          href="{{ asset('frontend/infixlmstheme/plugins/data-table/jquery.dataTables.min.css') }}">
     <style>
         .dataTables_paginate {
             float: right;
@@ -23,8 +23,8 @@
     </style>
 @endsection
 @section('js')
-    <script src="{{ asset('public/frontend/infixlmstheme/plugins/data-table/jquery.dataTables.min.js') }}"></script>
-    <script src="{{asset('public/js/pusher.min.js')}}"></script>
+    <script src="{{ asset('frontend/infixlmstheme/plugins/data-table/jquery.dataTables.min.js') }}"></script>
+    <script src="{{asset('js/pusher.min.js')}}"></script>
     <script>
         Pusher.logToConsole = false;
         let pusher = new Pusher('{{config('broadcasting.connections.pusher.key')}}', {

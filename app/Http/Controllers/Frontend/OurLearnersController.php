@@ -11,15 +11,7 @@ class OurLearnersController extends Controller
        public function index(Request $request)
     {
         try {
-            if (hasDynamicPage()) {
-                $row = FrontPage::where('slug', '/our-learners')->first();
-                $details = dynamicContentAppend($row->details);
-                return view('aorapagebuilder::pages.show', compact('row', 'details'));
-            } else {
-                // Static content loading logic (if needed in future)
-                $frontendContent = FrontPage::first(); // Or any condition you want
-                return view('frontend.infixlmstheme.pages.Our-Learners', compact('frontendContent'));
-            }
+            return view('frontend.infixlmstheme.pages.Our-Learners');
         } catch (\Exception $e) {
             GettingError($e->getMessage(), url()->current(), request()->ip(), request()->userAgent());
         }

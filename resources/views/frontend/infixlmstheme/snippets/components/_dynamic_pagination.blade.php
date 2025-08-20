@@ -5,14 +5,14 @@
             @if ($paginator->onFirstPage())
                 <li class="page-item disabled" aria-disabled="true" aria-label="@lang('pagination.previous')">
                     <span class="page-link" aria-hidden="true">
-                        <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                        <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                     </span>
                 </li>
             @else
                 <li class="page-item">
                     <a class="page-link prevDynamicPage" href="#" rel="prev"
                        aria-label="@lang('pagination.previous')">
-                        <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                        <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                     </a>
                 </li>
             @endif
@@ -45,13 +45,13 @@
                 <li class="page-item">
                     <a class="page-link nextDynamicPage" href="#" rel="next"
                        aria-label="@lang('pagination.next')">
-                        <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                        <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                     </a>
                 </li>
             @else
                 <li class="page-item disabled" aria-disabled="true" aria-label="@lang('pagination.next')">
                     <span class="page-link" aria-hidden="true">
-                        <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                        <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                     </span>
                 </li>
             @endif

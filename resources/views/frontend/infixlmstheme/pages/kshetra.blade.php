@@ -1,7 +1,8 @@
 @extends('frontend.infixlmstheme.layouts.master')
-@section('title', 'Kshetra - Read Books by Categories')
+@section('title', 'SarvaKshetra|Kshetra')
 
 @section('mainContent')
+<div class="flex item-center">
 @foreach($categories as $category)
     <div class="mt-4 mb-4 ml-6 bg-[#F1F6F7] rounded-2xl max-w-xs w-full pt-4 px-4 pb-2">
         <div class="flex items-center">
@@ -19,6 +20,7 @@
         </div>
     </div>
 @endforeach
+</div>
 @endsection
 
 

@@ -41,7 +41,7 @@ return [
                 'purpose' => 'any'
             ],
             '512x512' => [
-                'path' => 'public/images/icons/icon-512x512.png',
+                'path' => 'images/icons/icon-512x512.png',
                 'purpose' => 'any'
             ],
         ],

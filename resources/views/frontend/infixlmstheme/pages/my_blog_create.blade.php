@@ -3,9 +3,9 @@
     {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('blog.Add Post')}}
 @endsection
 @section('css')
-    <link href="{{asset('public/backend/css/summernote-bs4.min.css/')}}{{assetVersion()}}" rel="stylesheet">
+    <link href="{{asset('backend/css/summernote-bs4.min.css/')}}{{assetVersion()}}" rel="stylesheet">
     <link rel="stylesheet"
-          href="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.css')}}{{assetVersion()}}"/>
+          href="{{asset('css/tagsinput.css')}}{{assetVersion()}}"/>
     <link rel="stylesheet" href="{{asset('Modules/Blog/Resources/views/assets/frontend.css')}}{{assetVersion()}}"/>
     <style>
 
@@ -76,11 +76,11 @@
         }
 
     </script>
-    <script src="{{asset('public/backend/js/summernote-bs4.min.js')}}{{assetVersion()}}"></script>
-    <script src="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('backend/js/summernote-bs4.min.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('js/tagsinput.js')}}{{assetVersion()}}"></script>
     <script src="{{asset('Modules/Blog/Resources/views/assets/frontend.js')}}{{assetVersion()}}"></script>
-    <script src="{{asset('public/js/wordcut.min.js')}}"></script>
-    <script src="{{asset('public/backend/js/summernote-word-count.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('js/wordcut.min.js')}}"></script>
+    <script src="{{asset('backend/js/summernote-word-count.js')}}{{assetVersion()}}"></script>
 
 @endsection
 

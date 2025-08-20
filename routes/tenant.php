@@ -3,7 +3,41 @@
 use App\Http\Controllers\StoreGoogleAnalyticsClientIdController;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
+use App\Models\FrontPage;
 use App\Http\Controllers\Company\Auth\CompanyRegisterController;
+
+
+Route::get('/placement-support', function () {
+    // Load page based on slug and active status
+    $page = FrontPage::where('slug', '/placement-support')
+        ->where('status', 1)
+        ->when(function () {
+            return isModuleActive('LmsSaas') || isModuleActive('LmsSaasMD');
+        }, function ($query) {
+            $query->where('lms_id', app('school')->id);
+        })
+        ->firstOrFail();
+
+    // Decode JSON fields (assuming multilingual content)
+    $locale = app()->getLocale(); // e.g. 'en', 'hi'
+if (is_string($page->title)) {
+    $page->title = json_decode($page->title, true);
+}
+if (is_string($page->sub_title)) {
+    $page->sub_title = json_decode($page->sub_title, true);
+}
+if (is_string($page->details)) {
+    $page->details = json_decode($page->details, true);
+}
+
+
+    return view('frontend.infixlmstheme.pages.placement-support', [
+        'title' => $page->title[$locale] ?? '',
+        'subTitle' => $page->sub_title[$locale] ?? '',
+        'details' => $page->details[$locale] ?? '',
+    ]);
+});
+
 
 Auth::routes(['verify' => true]);
 
@@ -44,10 +78,22 @@ Route::group(['namespace' => 'Frontend'], function () {
     Route::get('become-instructor', 'InstructorController@becomeInstructor')->name('becomeInstructor');
     Route::get('instructorDetails/{id}/{name}', 'InstructorController@instructorDetails')->name('instructorDetails');
 
-    Route::get('placement-partners', 'PlacementPartnersController@index')->name('placement-partners');
+    Route::get('placement-partners', 'PlacementPartnersController@index')->name('placement.partners');
 
-    Route::get('our-learners', 'OurLearnersController@index')->name('placement-partners');
+    Route::get('our-services', 'OurServicesController@index')->name('our-services');
+
+    Route::get('companies', 'CompanyController@index')->name('companies');
     
+    Route::get('companies/how-it-works', 'CompanyController@howitwork')->name('companies.howitwork');
+
+    Route::get('interns/how-it-works', 'InternController@howitwork')->name('interns.howitwork');
+
+    Route::get('our-learners', 'OurLearnersController@index')->name('our-learners');
+    
+// web.php (routes file me)
+    Route::get('internship', 'InternController@index')->name('internships');
+
+    Route::get('jobs', 'JobsController@index')->name('jobs');
 
     // Route::get('become-placement-partner', 'PlacementPartnerController@showForm')->name('becomePlacementPartner');
     // Route::post('become-placement-partner-submit', 'PlacementPartnerController@submitForm')->name('placementPartner.submit');
@@ -535,3 +581,6 @@ Route::group(['prefix' => 'company', 'as' => 'company.'], function() {
     // POST: Handle registration
     Route::post('register', [CompanyRegisterController::class, 'register'])->name('register.post');
 });
+
+Route::get('tasks', 'Frontend\TaskController@readSomeTasks')->name('tasks.list');
+

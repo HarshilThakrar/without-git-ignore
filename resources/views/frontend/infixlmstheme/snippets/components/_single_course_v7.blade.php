@@ -56,7 +56,7 @@
                                 @if(!$course->isLoginUserEnrolled && !$course->isLoginUserCart)
                                     <a href="#" class="cart_store"
                                        data-id="{{$course->id}}">
-                                        <img src="{{asset('public/frontend/infixlmstheme/svg/cart.svg')}}" alt="cart">
+                                        <img src="{{asset('frontend/infixlmstheme/svg/cart.svg')}}" alt="cart">
                                     </a>
                                 @endif
                             @endauth
@@ -64,7 +64,7 @@
                                 @if(!$course->isGuestUserCart)
                                     <a href="#" class="cart_store"
                                        data-id="{{$course->id}}">
-                                        <img src="{{asset('public/frontend/infixlmstheme/svg/cart.svg')}}" alt="cart">
+                                        <img src="{{asset('frontend/infixlmstheme/svg/cart.svg')}}" alt="cart">
                                     </a>
                                 @endif
                             @endguest

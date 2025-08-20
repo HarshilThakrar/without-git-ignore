@@ -116,7 +116,7 @@
                                         </svg>
                                     @endfor
                                     @if ($main_stars>$stars)
-                                        <img src="{{asset('public/frontend/infixlmstheme/img/svg/half_star.svg')}}" alt="">
+                                        <img src="{{asset('frontend/infixlmstheme/img/svg/half_star.svg')}}" alt="">
                                     @endif
                                     @if($main_stars==0)
                                         @for ($i = 0; $i <  5; $i++)
@@ -1199,7 +1199,7 @@
                                                                     <a href="{{courseDetailsUrl(@$r->id,@$r->type,@$r->slug)}}">
                                                                         <div class="course-item-img lazy">
                                                                             <img class="w-100"
-                                                                                 src="{{ file_exists($r->thumbnail) ? asset($r->thumbnail) : asset('public/\uploads/course_sample.png') }}"
+                                                                                 src="{{ file_exists($r->thumbnail) ? asset($r->thumbnail) : asset('\uploads/course_sample.png') }}"
                                                                                  alt="">
 
                                                                             @if($r->level)
@@ -2094,7 +2094,7 @@
                                     <a href="{{courseDetailsUrl(@$c->id,@$c->type,@$c->slug)}}">
                                         <div class="course-item-img lazy">
                                             <img class="w-100"
-                                                 src="{{ file_exists($c->thumbnail) ? asset($c->thumbnail) : asset('public/\uploads/course_sample.png') }}"
+                                                 src="{{ file_exists($c->thumbnail) ? asset($c->thumbnail) : asset('\uploads/course_sample.png') }}"
                                                  alt="">
                                             <span class="course-tag"><span>Static</span></span>
                                         </div>

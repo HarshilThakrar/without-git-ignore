@@ -9,11 +9,13 @@
 
     <title>{{ config('app.name', 'Laravel') }}</title>
 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <!-- Scripts -->
     <script src="{{ asset('js/app.js') }}" defer></script>
 
     <!-- Fonts -->
     <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="stylesheet" href="{{ asset('css/aoraeditor-components.css') }}">
     <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
 
     <link rel="stylesheet" href="http://cdn.bootcss.com/toastr.js/latest/css/toastr.min.css">
@@ -82,6 +84,7 @@
 </div>
 
 <script src="{{asset('backend/vendors/js/jquery-3.5.1.min.js')}}"></script>
+<script src="/js/custom.js"></script>
 {{--        <script src="{{asset('backend/vendors/js/jquery-3.2.1.min.js')}}"></script>--}}
 <script src="http://cdn.bootcss.com/toastr.js/latest/js/toastr.min.js"></script>
 {!! Toastr::message() !!}

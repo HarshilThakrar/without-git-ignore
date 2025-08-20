@@ -21,7 +21,7 @@
                                     <div class="d-flex justify-content-end align-items-center  flex-wrap flex-grow-1">
                                         <ul class="d-flex flex-wrap">
                                             <li><a download class="primary-btn radius_30px   fix-gr-bg"
-                                                   href="{{ asset('public/uploads/staff.xlsx') }}"><i
+                                                   href="{{ asset('uploads/staff.xlsx') }}"><i
                                                         class="ti-import"></i>Sample File Download</a></li>
                                         </ul>
                                     </div>

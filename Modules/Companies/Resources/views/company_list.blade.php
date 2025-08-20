@@ -1,6 +1,6 @@
 @extends('backend.master')
 @push('styles')
-    <link rel="stylesheet" href="{{asset('public/backend/css/student_list.css')}}"/>
+    <link rel="stylesheet" href="{{asset('backend/css/student_list.css')}}"/>
 @endpush
 @php
     $table_name='users';
@@ -110,17 +110,17 @@
 @endsection
 @push('scripts')
 
-    @if ($errors->any())
-        <script>
-            @if(Session::has('type'))
-            @if(Session::get('type')=="store")
-            $('#add_student').modal('show');
+    @if ($errors->any() && Session::has('type'))
+    <script>
+        $(document).ready(function() {
+            @if(Session::get('type') == "store")
+                $('#add_student').modal('show');
             @else
-            $('#editStudent').modal('show');
+                $('#editStudent').modal('show');
             @endif
-            @endif
-        </script>
-    @endif
+        });
+    </script>
+@endif
 
 
     @php
@@ -152,6 +152,6 @@
 
     </script>
 
-    <script src="{{asset('public/backend/js/student_list.js')}}"></script>
+    <script src="{{asset('backend/js/student_list.js')}}"></script>
 
 @endpush

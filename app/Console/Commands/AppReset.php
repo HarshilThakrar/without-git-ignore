@@ -172,13 +172,13 @@ class AppReset extends Command
 
     public function removeUploadedImageFile()
     {
-        $path = 'public/uploads/main/images';
+        $path = 'uploads/main/images';
         $this->delete_directory($path);
 
-        $path = 'public/uploads/main/file';
+        $path = 'uploads/main/file';
         $this->delete_directory($path);
 
-        $path = 'public/database-backup';
+        $path = 'database-backup';
         $this->delete_directory($path);
     }
 

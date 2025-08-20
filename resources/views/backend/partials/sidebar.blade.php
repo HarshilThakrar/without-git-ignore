@@ -3,7 +3,6 @@
 @endphp
     <!-- sidebar part here -->
 <nav id="sidebar" class="sidebar  {{$user->sidebar!=1?'d-none':''}}">
-
     <div class="sidebar-header update_sidebar">
         <a class="large_logo" href="{{ url('/') }}">
             <img src="{{ getLogoImage(Settings('logo')) }}" alt="">
@@ -25,7 +24,6 @@
             @if(isModuleActive('UserGroup') && $user->userGroup  && $user->userGroup->group->status)
                 <p class="text-nowrap mb-2">{{$user->userGroup->group->title}}</p>
             @endif
-
             <div class="sidebar-badge">
                 @php
                     $already=[];
@@ -46,12 +44,10 @@
                         <img
                             src="{{asset($b->image)}}" alt=""></div>
                 @endforeach
-
             </div>
         </div>
     @endif
     <ul id="sidebar_menu">
-
         @if ((isModuleActive('LmsSaas') || isModuleActive('LmsSaasMD')) && SaasDomain() != 'main' && !hasActiveSaasPlan())
             <li>
                 <a href="#" class="has-arrow" aria-expanded="false">
@@ -62,7 +58,6 @@
                         <span>{{ __('saas.Saas Management') }}</span>
                     </div>
                 </a>
-
                 <ul>
                     <li>
                         <a href="{{ route('saas.myPlan') }}">{{ __('saas.My Plan') }}</a>
@@ -70,7 +65,6 @@
                 </ul>
             </li>
         @else
-
             @if ((isModuleActive('LmsSaas') || isModuleActive('LmsSaasMD')) && SaasDomain() != 'main' && hasActiveSaasPlan())
                 <li>
                     <a href="#" class="has-arrow" aria-expanded="false">
@@ -81,7 +75,6 @@
                             <span>{{ __('saas.Saas Management') }}</span>
                         </div>
                     </a>
-
                     <ul>
                         <li>
                             <a href="{{ route('saas.myPlan') }}">{{ __('saas.My Plan') }}</a>
@@ -121,7 +114,6 @@
                                                 'frontend.ContactPageContent',
         //                                        'frontend.pageContent'
                                         ];
-
                                         }
                                            if (isModuleActive('AdvanceQuiz')){
                                                 $setup =\Modules\Quiz\Entities\QuizeSetup::getData();
@@ -133,15 +125,12 @@
                                             }
                                            $submenus =   $submenus->whereNotIn('route',$ignoreDynamicPage);
                             @endphp
-
                             @if(auth()->user()->role_id==1)
                                 @if($menu->route == 'users.my_panel.index')
                                     @continue
                                 @endif
                             @endif
-
                             @if(permissionCheck($menu->route))
-
                                 @if(!$menu->module ||  isModuleActive($menu->module))
                                     @php
                                         $hasChild =$submenus->count();
@@ -201,6 +190,4 @@
             @endif
         @endif
     </ul>
-
 </nav>
-

@@ -3,8 +3,8 @@
     {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('assignment.Assignment')}}
 @endsection
 @section('css')
-    <link href="{{asset('public/backend/css/summernote-bs4.min.css/')}}" rel="stylesheet">
-    <link href="{{asset('public/frontend/compact/css/myProfile.css')}}" rel="stylesheet"/>
+    <link href="{{asset('backend/css/summernote-bs4.min.css/')}}" rel="stylesheet">
+    <link href="{{asset('frontend/compact/css/myProfile.css')}}" rel="stylesheet"/>
     <style>
         ::file-selector-button{
             line-height: 1.4;
@@ -14,7 +14,7 @@
 @endsection
 @section('js')
 
-    <script src="{{asset('public/backend/js/summernote-bs4.min.js')}}"></script>
+    <script src="{{asset('backend/js/summernote-bs4.min.js')}}"></script>
     <script>
         $(document).ready(function () {
             if ($('.lms_summernote').length) {

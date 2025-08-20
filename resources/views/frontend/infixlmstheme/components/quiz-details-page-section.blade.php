@@ -474,7 +474,7 @@
                                                                 <a href="{{courseDetailsUrl(@$r->id,@$r->type,@$r->slug)}}">
                                                                     <div class="course-item-img lazy">
                                                                         <img class="w-100"
-                                                                             src="{{ file_exists($r->thumbnail) ? asset($r->thumbnail) : asset('public/\uploads/course_sample.png') }}"
+                                                                             src="{{ file_exists($r->thumbnail) ? asset($r->thumbnail) : asset('\uploads/course_sample.png') }}"
                                                                              alt="">
                                                                         <span
                                                                             class="course-tag"><span>Static</span></span>

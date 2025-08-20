@@ -64,7 +64,7 @@ class PermissionSection extends Model
 
         $permissoins = $this->hasMany(Permission::class, 'section_id');
 
-        $user = \auth()->user();
+        $user =\auth()->user();
 
         if ($user->role_id != 1) {
             $query = RolePermission::select('permission_id');

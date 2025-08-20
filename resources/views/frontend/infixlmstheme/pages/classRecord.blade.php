@@ -4,13 +4,13 @@
 @endsection
 @section('css')
     @if(isRtl())
-        <link href="{{asset('public/frontend/infixlmstheme/css/full_screen_rtl.css')}}{{assetVersion()}}"
+        <link href="{{asset('frontend/infixlmstheme/css/full_screen_rtl.css')}}{{assetVersion()}}"
               rel="stylesheet"/>
     @else
-        <link href="{{asset('public/frontend/infixlmstheme/css/full_screen.css')}}{{assetVersion()}}" rel="stylesheet"/>
+        <link href="{{asset('frontend/infixlmstheme/css/full_screen.css')}}{{assetVersion()}}" rel="stylesheet"/>
     @endif
-    {{-- <link href="{{asset('public/frontend/infixlmstheme/css/class_details.css')}}{{assetVersion()}}" rel="stylesheet"/> --}}
-    <link href="{{asset('public/backend/css/summernote-bs4.min.css')}}{{assetVersion()}}" rel="stylesheet">
+    {{-- <link href="{{asset('frontend/infixlmstheme/css/class_details.css')}}{{assetVersion()}}" rel="stylesheet"/> --}}
+    <link href="{{asset('backend/css/summernote-bs4.min.css')}}{{assetVersion()}}" rel="stylesheet">
     <style>
         .default-font {
             font-family: "Jost", sans-serif;

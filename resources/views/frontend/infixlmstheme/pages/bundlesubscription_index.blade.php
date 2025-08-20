@@ -3,7 +3,7 @@
     {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('frontend.Bundle')}}
 @endsection
 @section('css')
-    <link href="{{asset('public/frontend/infixlmstheme/css/package.css')}}" rel="stylesheet">
+    <link href="{{asset('frontend/infixlmstheme/css/package.css')}}" rel="stylesheet">
     <link href="{{asset('Modules/AoraPageBuilder/Resources/assets/css/style1.css')}}" rel="stylesheet">
 @endsection
 

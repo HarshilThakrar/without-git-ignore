@@ -52,7 +52,7 @@
                                 <div class="floating-placeholder">
                                     <input type="email" name="email"
                                         class="form-control"
-                                        placeholder=" " {{-- empty placeholder to allow :placeholder-shown --}}
+                                        placeholder=" "
                                         value="{{ old('email') }}"
                                         required>
                                     <span class="floating-text">{{ __('common.Enter Email') }}</span>

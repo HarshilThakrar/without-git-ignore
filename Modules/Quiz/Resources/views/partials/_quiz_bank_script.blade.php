@@ -1,5 +1,5 @@
-<script src="{{asset('public/plugins/drawflow/drawflow.js')}}"></script>
-<link rel="stylesheet" href="{{asset('public/plugins/drawflow/drawflow.css')}}">
+<script src="{{asset('plugins/drawflow/drawflow.js')}}"></script>
+<link rel="stylesheet" href="{{asset('plugins/drawflow/drawflow.css')}}">
 <script>
     let connections = $('#connection').val();
     let options = connections.split(",");

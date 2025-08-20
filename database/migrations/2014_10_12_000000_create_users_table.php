@@ -58,7 +58,7 @@ class CreateUsersTable extends Migration
             $table->unsignedInteger('currency_id')->default(112);
             $table->integer('special_commission')->default(1);
             $table->string('payout')->default('PayPal');
-            $table->string('payout_icon')->default('public/uploads/payout/pay_1.png');
+            $table->string('payout_icon')->default('uploads/payout/pay_1.png');
             $table->string('payout_email')->default('demo@paypal.com');
             $table->string('referral', 10)->nullable()->unique();
             $table->boolean('added_by')->default(0);

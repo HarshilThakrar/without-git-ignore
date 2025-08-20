@@ -1,5 +1,4 @@
-<link rel="stylesheet" href="{{themeAsset('css/sections/sponsor.css')}}">
-
+<link rel="stylesheet" href="{{ asset('frontend/infixlmstheme/css/sections/sponsor.css') }}">
 <div class="sponsor">
     @if(count($result)!=0)
         <div class="sponsor-title text-center">

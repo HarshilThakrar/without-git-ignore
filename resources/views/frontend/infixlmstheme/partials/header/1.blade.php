@@ -393,7 +393,7 @@
 @if(Settings('show_cart')==1)
     <a href="#" class="float notification_wrapper cart_icon">
         <div class="notify_icon cart_store" style="padding-top: 7px">
-            <img style="max-width: 30px;" src="{{asset('/public/frontend/infixlmstheme/')}}/img/svg/cart_white.svg"
+            <img style="max-width: 30px;" src="{{asset('frontend/infixlmstheme/')}}/img/svg/cart_white.svg"
                  alt="">
         </div>
         <span class="notify_count">{{@cartItem()}}</span>

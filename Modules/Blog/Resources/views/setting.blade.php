@@ -8,7 +8,7 @@
 @endsection
 @section('mainContent')
     <link rel="stylesheet"
-          href="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.css')}}{{assetVersion()}}"/>
+          href="{{asset('css/tagsinput.css')}}{{assetVersion()}}"/>
 
     {!! generateBreadcrumb() !!}
     <section class="admin-visitor-area up_st_admin_visitor">

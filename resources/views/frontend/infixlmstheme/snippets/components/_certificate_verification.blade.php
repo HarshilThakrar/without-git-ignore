@@ -4,7 +4,7 @@
 
 
 
-    <link rel="stylesheet" href="{{asset('public/frontend/infixlmstheme/css/homepageV7/verify-certificate-v7.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/homepageV7/verify-certificate-v7.css')}}">
     <div class="verify_certificate_section container">
         <div class="row justify-content-center">
             <div class="col-md-6 d-flex flex-column align-items-center">

@@ -43,7 +43,7 @@ class CreatePaymentMethodsTable extends Migration
                 'type' => 'System',
                 'active_status' => 1,
                 'module_status' => 1,
-                'logo' => 'public/demo/gateway/paypal.png',
+                'logo' => 'demo/gateway/paypal.png',
                 'created_at' => now(),
                 'updated_at' => now(),
             ], [
@@ -51,7 +51,7 @@ class CreatePaymentMethodsTable extends Migration
                 'type' => 'System',
                 'active_status' => 1,
                 'module_status' => 1,
-                'logo' => 'public/demo/gateway/stripe.png',
+                'logo' => 'demo/gateway/stripe.png',
                 'created_at' => now(),
                 'updated_at' => now(),
             ], [
@@ -59,7 +59,7 @@ class CreatePaymentMethodsTable extends Migration
                 'type' => 'System',
                 'active_status' => 1,
                 'module_status' => 1,
-                'logo' => 'public/demo/gateway/paystack.png',
+                'logo' => 'demo/gateway/paystack.png',
                 'created_at' => now(),
                 'updated_at' => now(),
             ], [
@@ -67,7 +67,7 @@ class CreatePaymentMethodsTable extends Migration
                 'type' => 'System',
                 'active_status' => 1,
                 'module_status' => 1,
-                'logo' => 'public/demo/gateway/razorpay.png',
+                'logo' => 'demo/gateway/razorpay.png',
                 'created_at' => now(),
                 'updated_at' => now(),
             ], [
@@ -75,7 +75,7 @@ class CreatePaymentMethodsTable extends Migration
                 'type' => 'System',
                 'active_status' => 1,
                 'module_status' => 1,
-                'logo' => 'public/demo/gateway/paytm.png',
+                'logo' => 'demo/gateway/paytm.png',
                 'created_at' => now(),
                 'updated_at' => now(),
             ], [

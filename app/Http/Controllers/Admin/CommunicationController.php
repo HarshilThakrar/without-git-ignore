@@ -108,7 +108,7 @@ class CommunicationController extends Controller
             $data['messages'] = $output;
             $receiver = User::find($receiver_id);
             $data['receiver_name'] = $receiver->name;
-            $data['avatar'] = url('public/' . $receiver->image);
+            $data['avatar'] = url($receiver->image);
             return response()->json($data);
 
         } catch (\Exception $e) {

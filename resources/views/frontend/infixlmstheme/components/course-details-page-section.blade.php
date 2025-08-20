@@ -110,7 +110,7 @@
 
                                     @endfor
                                     @if ($main_stars>$stars)
-                                        <img src="{{asset('public/frontend/infixlmstheme/img/svg/half_star.svg')}}"
+                                        <img src="{{asset('frontend/infixlmstheme/img/svg/half_star.svg')}}"
                                              alt="">
                                     @endif
                                     @if($main_stars==0)
@@ -2096,19 +2096,19 @@
                                 {{--                             <h4 class="mt-30 mb-3">Material Included</h4>--}}
                                 {{--                            <ul class="material_included d-flex gap-4 align-items-center">--}}
                                 {{--                                <li>--}}
-                                {{--                                    <img src="{{asset('public/frontend/infixlmstheme/svg/video.svg')}}" alt="">--}}
+                                {{--                                    <img src="{{asset('frontend/infixlmstheme/svg/video.svg')}}" alt="">--}}
                                 {{--                                </li>--}}
                                 {{--                                <li>--}}
-                                {{--                                    <img src="{{asset('public/frontend/infixlmstheme/svg/image.svg')}}" alt="">--}}
+                                {{--                                    <img src="{{asset('frontend/infixlmstheme/svg/image.svg')}}" alt="">--}}
                                 {{--                                </li>--}}
                                 {{--                                <li>--}}
-                                {{--                                    <img src="{{asset('public/frontend/infixlmstheme/svg/doc.svg')}}" alt="">--}}
+                                {{--                                    <img src="{{asset('frontend/infixlmstheme/svg/doc.svg')}}" alt="">--}}
                                 {{--                                </li>--}}
                                 {{--                                <li>--}}
-                                {{--                                    <img src="{{asset('public/frontend/infixlmstheme/svg/code.svg')}}" alt="">--}}
+                                {{--                                    <img src="{{asset('frontend/infixlmstheme/svg/code.svg')}}" alt="">--}}
                                 {{--                                </li>--}}
                                 {{--                                <li>--}}
-                                {{--                                    <img src="{{asset('public/frontend/infixlmstheme/svg/gift.svg')}}" alt="">--}}
+                                {{--                                    <img src="{{asset('frontend/infixlmstheme/svg/gift.svg')}}" alt="">--}}
                                 {{--                                </li>--}}
                                 {{--                            </ul>--}}
 
@@ -2225,7 +2225,7 @@
                                                 <a href="{{courseDetailsUrl(@$c->id,@$c->type,@$c->slug)}}">
                                                     <div class="course-item-img lazy">
                                                         <img class="w-100"
-                                                             src="{{ file_exists($c->thumbnail) ? asset($c->thumbnail) : asset('public/\uploads/course_sample.png') }}"
+                                                             src="{{ file_exists($c->thumbnail) ? asset($c->thumbnail) : asset('\uploads/course_sample.png') }}"
                                                              alt="">
                                                         <span class="course-tag"><span>Static</span></span>
                                                     </div>
@@ -2561,7 +2561,7 @@
     </script>
 
 </div>
-<script src="{{asset('public/frontend/infixlmstheme/js/course-coupon.js')}}"></script>
+<script src="{{asset('frontend/infixlmstheme/js/course-coupon.js')}}"></script>
 
 <script>
 

@@ -1,5 +1,5 @@
-<link rel="stylesheet" href="{{themeAsset('css/sections/homepage_v7.css')}}">
-<link rel="stylesheet" href="{{asset('public/frontend/infixlmstheme/css/homepageV7/header-v7.css')}}">
+<link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/sections/homepage_v7.css')}}">
+<link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/homepageV7/header-v7.css')}}">
 
  <style>
     .heading-category-dropdown ul {
@@ -30,150 +30,9 @@
                         <a href="{{url('/')}}" class="heading-logo d-block">
                             <img src="{{getLogoImage(Settings('logo') )}}" class="home d-block" alt="Infix LMS">
                         </a>
-                        
-                        @if(Settings('hide_menu_search_box')!=1)
-
-                            <div class="heading-search-box">
-                                <form action="{{route('search')}}">
-
-                                    <div class="form-box">
-                                        <label for="search" class="form-icon"><i class="fas fa-search"></i></label>
-                                        <input type="text" name="query" id="search" class="form-control"
-                                               placeholder="{{__('frontend.What are you looking for?')}}"
-                                               required="">
-                                    </div>
-                                </form>
-                            </div>
-                        @endif
                     </div>
-                    <div class="d-flex align-items-center gap-3 flex-grow-1 justify-content-end">
-                        @if(Settings('category_show'))
-                            <div class="heading-category">
-                                <div class="heading-category-inner" id="showCateDrop">
-                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
-                                         xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M5.216 0H0.58C0.426174 0 0.278649 0.061107 0.169878 0.169878C0.0611069 0.278649 0 0.426174 0 0.58V5.216C0 5.29217 0.0150021 5.36759 0.0441499 5.43796C0.0732976 5.50833 0.11602 5.57226 0.169878 5.62612C0.223736 5.67998 0.287675 5.7227 0.358044 5.75185C0.428412 5.781 0.503833 5.796 0.58 5.796H5.216C5.36983 5.796 5.51735 5.73489 5.62612 5.62612C5.73489 5.51735 5.796 5.36983 5.796 5.216V0.58C5.796 0.426174 5.73489 0.278649 5.62612 0.169878C5.51735 0.061107 5.36983 0 5.216 0Z"
-                                            fill="url(#paint0_linear_2444_2023)"/>
-                                        <path
-                                            d="M12.1691 8.62148e-07H7.53313C7.3793 8.62148e-07 7.23177 0.0611078 7.123 0.169879C7.01423 0.27865 6.95312 0.426175 6.95312 0.580001V5.216C6.95313 5.29217 6.96812 5.36759 6.99727 5.43796C7.02642 5.50833 7.06914 5.57227 7.123 5.62612C7.17686 5.67998 7.2408 5.7227 7.31117 5.75185C7.38154 5.781 7.45696 5.796 7.53313 5.796H12.1701C12.2463 5.796 12.3217 5.781 12.3921 5.75185C12.4624 5.7227 12.5264 5.67998 12.5802 5.62612C12.6341 5.57227 12.6768 5.50833 12.706 5.43796C12.7351 5.36759 12.7501 5.29217 12.7501 5.216V0.580001C12.7501 0.50375 12.7351 0.428247 12.7059 0.357813C12.6767 0.287379 12.6339 0.223396 12.5799 0.169525C12.5259 0.115654 12.4619 0.0729522 12.3914 0.0438634C12.3209 0.0147745 12.2454 -0.000130605 12.1691 8.62148e-07Z"
-                                            fill="url(#paint1_linear_2444_2023)"/>
-                                        <path
-                                            d="M5.216 6.95508H0.58C0.426174 6.95508 0.278649 7.01618 0.169878 7.12495C0.0611069 7.23373 0 7.38125 0 7.53508V12.1671C0 12.2433 0.0150021 12.3187 0.0441499 12.389C0.0732976 12.4594 0.11602 12.5233 0.169878 12.5772C0.223736 12.6311 0.287675 12.6738 0.358044 12.7029C0.428412 12.7321 0.503833 12.7471 0.58 12.7471H5.216C5.29217 12.7471 5.36759 12.7321 5.43796 12.7029C5.50833 12.6738 5.57226 12.6311 5.62612 12.5772C5.67998 12.5233 5.7227 12.4594 5.75185 12.389C5.781 12.3187 5.796 12.2433 5.796 12.1671V7.53008C5.79468 7.37712 5.73299 7.23088 5.62436 7.12318C5.51574 7.01549 5.36896 6.95507 5.216 6.95508Z"
-                                            fill="url(#paint2_linear_2444_2023)"/>
-                                        <path
-                                            d="M12.1691 6.95508H7.53313C7.3793 6.95508 7.23177 7.01618 7.123 7.12496C7.01423 7.23373 6.95312 7.38126 6.95312 7.53508V12.1671C6.95313 12.2433 6.96812 12.3187 6.99727 12.389C7.02642 12.4594 7.06914 12.5233 7.123 12.5772C7.17686 12.6311 7.2408 12.6738 7.31117 12.7029C7.38154 12.7321 7.45696 12.7471 7.53313 12.7471H12.1701C12.2463 12.7471 12.3217 12.7321 12.3921 12.7029C12.4624 12.6738 12.5264 12.6311 12.5802 12.5772C12.6341 12.5233 12.6768 12.4594 12.706 12.389C12.7351 12.3187 12.7501 12.2433 12.7501 12.1671V7.53008C12.7488 7.37695 12.687 7.23055 12.5781 7.12283C12.4693 7.01511 12.3223 6.95481 12.1691 6.95508Z"
-                                            fill="url(#paint3_linear_2444_2023)"/>
-                                        <path
-                                            d="M19.1233 0H14.4863C14.4101 0 14.3347 0.0150021 14.2643 0.0441499C14.1939 0.0732976 14.13 0.11602 14.0761 0.169878C14.0223 0.223736 13.9796 0.287675 13.9504 0.358044C13.9213 0.428412 13.9063 0.503833 13.9062 0.58V5.216C13.9062 5.29217 13.9213 5.36759 13.9504 5.43796C13.9796 5.50833 14.0223 5.57226 14.0761 5.62612C14.13 5.67998 14.1939 5.7227 14.2643 5.75185C14.3347 5.781 14.4101 5.796 14.4863 5.796H19.1233C19.1994 5.796 19.2748 5.781 19.3452 5.75185C19.4156 5.7227 19.4795 5.67998 19.5334 5.62612C19.5872 5.57226 19.63 5.50833 19.6591 5.43796C19.6883 5.36759 19.7032 5.29217 19.7032 5.216V0.58C19.7032 0.426174 19.6422 0.278649 19.5334 0.169878C19.4246 0.061107 19.2771 0 19.1233 0Z"
-                                            fill="url(#paint4_linear_2444_2023)"/>
-                                        <path
-                                            d="M19.1233 6.95508H14.4863C14.4101 6.95508 14.3347 6.97008 14.2643 6.99923C14.1939 7.02838 14.13 7.0711 14.0761 7.12495C14.0223 7.17881 13.9796 7.24275 13.9504 7.31312C13.9213 7.38349 13.9063 7.45891 13.9062 7.53508V12.1671C13.9062 12.2433 13.9213 12.3187 13.9504 12.389C13.9796 12.4594 14.0223 12.5233 14.0761 12.5772C14.13 12.6311 14.1939 12.6738 14.2643 12.7029C14.3347 12.7321 14.4101 12.7471 14.4863 12.7471H19.1233C19.1994 12.7471 19.2748 12.7321 19.3452 12.7029C19.4156 12.6738 19.4795 12.6311 19.5334 12.5772C19.5872 12.5233 19.63 12.4594 19.6591 12.389C19.6883 12.3187 19.7032 12.2433 19.7032 12.1671V7.53008C19.7019 7.37712 19.6402 7.23088 19.5316 7.12318C19.423 7.01549 19.2762 6.95507 19.1233 6.95508Z"
-                                            fill="url(#paint5_linear_2444_2023)"/>
-                                        <path
-                                            d="M5.216 14.2002H0.58C0.426174 14.2002 0.278649 14.2613 0.169878 14.3701C0.0611069 14.4789 0 14.6264 0 14.7802V19.4172C0 19.571 0.0611069 19.7186 0.169878 19.8273C0.278649 19.9361 0.426174 19.9972 0.58 19.9972H5.216C5.36983 19.9972 5.51735 19.9361 5.62612 19.8273C5.73489 19.7186 5.796 19.571 5.796 19.4172V14.7802C5.796 14.6264 5.73489 14.4789 5.62612 14.3701C5.51735 14.2613 5.36983 14.2002 5.216 14.2002Z"
-                                            fill="url(#paint6_linear_2444_2023)"/>
-                                        <path
-                                            d="M12.1691 14.2002H7.53313C7.3793 14.2002 7.23177 14.2613 7.123 14.3701C7.01423 14.4789 6.95312 14.6264 6.95312 14.7802V19.4172C6.95312 19.571 7.01423 19.7186 7.123 19.8273C7.23177 19.9361 7.3793 19.9972 7.53313 19.9972H12.1701C12.3239 19.9972 12.4715 19.9361 12.5802 19.8273C12.689 19.7186 12.7501 19.571 12.7501 19.4172V14.7802C12.7501 14.7039 12.7351 14.6284 12.7059 14.558C12.6767 14.4876 12.6339 14.4236 12.5799 14.3697C12.5259 14.3159 12.4619 14.2731 12.3914 14.244C12.3209 14.215 12.2454 14.2001 12.1691 14.2002Z"
-                                            fill="url(#paint7_linear_2444_2023)"/>
-                                        <path
-                                            d="M19.1233 14.2002H14.4863C14.4101 14.2002 14.3347 14.2152 14.2643 14.2444C14.1939 14.2735 14.13 14.3162 14.0761 14.3701C14.0223 14.4239 13.9796 14.4879 13.9504 14.5582C13.9213 14.6286 13.9063 14.704 13.9062 14.7802V19.4172C13.9062 19.4934 13.9213 19.5688 13.9504 19.6392C13.9796 19.7095 14.0223 19.7735 14.0761 19.8273C14.13 19.8812 14.1939 19.9239 14.2643 19.953C14.3347 19.9822 14.4101 19.9972 14.4863 19.9972H19.1233C19.2771 19.9972 19.4246 19.9361 19.5334 19.8273C19.6422 19.7186 19.7032 19.571 19.7032 19.4172V14.7802C19.7032 14.6264 19.6422 14.4789 19.5334 14.3701C19.4246 14.2613 19.2771 14.2002 19.1233 14.2002Z"
-                                            fill="url(#paint8_linear_2444_2023)"/>
-                                        <defs>
-                                            <linearGradient id="paint0_linear_2444_2023" x1="0.524525" y1="3.89978"
-                                                            x2="5.51755"
-                                                            y2="2.76128" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint1_linear_2444_2023" x1="7.47774" y1="3.89978"
-                                                            x2="12.4715"
-                                                            y2="2.76091" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint2_linear_2444_2023" x1="0.524525" y1="10.8522"
-                                                            x2="5.51721"
-                                                            y2="9.71295" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint3_linear_2444_2023" x1="7.47774" y1="10.8522"
-                                                            x2="12.4712"
-                                                            y2="9.71258" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint4_linear_2444_2023" x1="14.4309" y1="3.89978"
-                                                            x2="19.4247"
-                                                            y2="2.76091" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint5_linear_2444_2023" x1="14.4309" y1="10.8522"
-                                                            x2="19.4243"
-                                                            y2="9.71258" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint6_linear_2444_2023" x1="0.524525" y1="18.1006"
-                                                            x2="5.51763"
-                                                            y2="16.9623" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint7_linear_2444_2023" x1="7.47774" y1="18.1006"
-                                                            x2="12.4716"
-                                                            y2="16.962" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                            <linearGradient id="paint8_linear_2444_2023" x1="14.4309" y1="18.1006"
-                                                            x2="19.4247"
-                                                            y2="16.962" gradientUnits="userSpaceOnUse">
-                                                <stop stop-color="var(--system_primery_gredient1)"/>
-                                                <stop offset="1" stop-color="var(--system_primery_gredient2)"/>
-                                            </linearGradient>
-                                        </defs>
-                                    </svg>
-                                </div>
-                                <div class="heading-category-dropdown" id="cateDropDown">
-                                    <ul>
-                                        @if(isset($categories))
-                                            @foreach($categories as $category)
-                                                <li>
-                                                    <a href="{{route('courses')}}?category={{$category->id}}">
-                                                        <span>{{$category->name}}</span>
-                                                        @if(isset($category->activeSubcategories))
-                                                            @if(count($category->activeSubcategories)!=0)
-                                                                <i class="ti ti-angle-right"></i>
-                                                            @endif
-                                                        @endif
-                                                    </a>
-                                                    @if(isset($category->activeSubcategories))
-                                                        @if(count($category->activeSubcategories)!=0)
-                                                            <ul>
-                                                                @if(isset($category->activeSubcategories))
-                                                                    @foreach( $category->activeSubcategories as $subcategory)
-                                                                        <li>
-                                                                            <a href="{{route('courses')}}?category={{$category->id}}">{{$subcategory->name}}</a>
-                                                                        </li>
-                                                                    @endforeach
-                                                                @endif
-                                                            </ul>
-                                                        @endif
-                                                    @endif
-                                                </li>
-                                            @endforeach
-                                        @endif
-                                    </ul>
-                                </div>
-                            </div>
-                        @endif
                         <nav class="d-none d-lg-block">
                             <ul class="heading-nav">
-
-
                                 @if(isset($menus))
                                     @foreach($menus->where('parent_id',null) as $menu)
                                         @php
@@ -434,7 +293,6 @@
         </div>
     </div>
 </header>
-<div class="heading-clear"></div>
 
 <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
     <div class="offcanvas-header d-flex justify-content-between">
@@ -536,7 +394,6 @@
                             @endif
                         @endif
                     </li>
-
                 @endforeach
             @endif
             @guest()
@@ -566,7 +423,6 @@
         </ul>
     </div>
 </div>
-
 <div class="heading_icons">
     <ul class="d-flex align-items-center">
         <li class="flex-grow-1 text-center"><a href="{{route('myWishlists')}}">
@@ -617,8 +473,6 @@
             </a></li>
     </ul>
 </div>
-
-
 <script>
     (function () {
         'use strict';
@@ -685,6 +539,4 @@
             }
         );
     });
-
-
 </script>

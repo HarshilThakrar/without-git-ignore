@@ -203,8 +203,8 @@
     <form action="{{ route('search') }}">
         <div class="banner-area">
             <div class="banner-img">
-                <img src="{{ asset('public/frontend/infixlmstheme/img/banner/banner-v5.svg')}}" class="d-none d-md-block" alt="">
-                <img src="{{ asset('public/frontend/infixlmstheme/img/banner/banner-v5-m.svg')}}" class="d-md-none" alt="">
+                <img src="{{ asset('frontend/infixlmstheme/img/banner/banner-v5.svg')}}" class="d-none d-md-block" alt="">
+                <img src="{{ asset('frontend/infixlmstheme/img/banner/banner-v5-m.svg')}}" class="d-md-none" alt="">
             </div>
 
             <div class="container">

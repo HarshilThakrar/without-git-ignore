@@ -1,6 +1,6 @@
 @extends('backend.master')
 @push('styles')
-    <link rel="stylesheet" href="{{asset('public/backend/css/daterangepicker.css')}}">
+    <link rel="stylesheet" href="{{asset('backend/css/daterangepicker.css')}}">
 @endpush
 @section('mainContent')
 
@@ -14,7 +14,7 @@
 
     <div class="container-fluid p-0">
 
-        <div class="row row-gap-4 justify-content-center mt-0">
+        <div class="row row-gap-4 mt-0">
 
             @if (permissionCheck('dashboard.number_of_student'))
                 <div class="col-md-6 col-lg-4 col-xl-3">
@@ -561,8 +561,8 @@
     @endif
 @endsection
 @push('scripts')
-    <script src="{{asset('public/backend/vendors/chartlist/Chart.min.js')}}"></script>
-    <script src="{{asset('public/backend/js/daterangepicker.min.js')}}"></script>
+    <script src="{{asset('backend/vendors/chartlist/Chart.min.js')}}"></script>
+    <script src="{{asset('backend/js/daterangepicker.min.js')}}"></script>
 
     <script>
         $('.userLoginChartDateRange').daterangepicker();

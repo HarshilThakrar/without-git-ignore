@@ -3,16 +3,16 @@
     {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('frontend.Question')}}
 @endsection
 @section('css')
-    <link rel="stylesheet" href="{{asset('public/frontend/infixlmstheme/css/support.css')}}{{assetVersion()}}">
+    <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/support.css')}}{{assetVersion()}}">
 
-    <link href="{{asset('public/backend/css/summernote-bs4.min.css/')}}{{assetVersion()}}" rel="stylesheet">
+    <link href="{{asset('backend/css/summernote-bs4.min.css/')}}{{assetVersion()}}" rel="stylesheet">
 
 @endsection
 @section('js')
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
             integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
             crossorigin="anonymous"></script>
-    <script src="{{asset('public/backend/js/summernote-bs4.min.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('backend/js/summernote-bs4.min.js')}}{{assetVersion()}}"></script>
     <script>
         $(document).ready(function () {
             $('.lms_summernote').summernote({
@@ -111,7 +111,7 @@
         }
 
     </script>
-    <script src="{{asset('public/js/pusher.min.js')}}"></script>
+    <script src="{{asset('js/pusher.min.js')}}"></script>
     <script>
         Pusher.logToConsole = false;
         let pusher = new Pusher('{{config('broadcasting.connections.pusher.key')}}', {

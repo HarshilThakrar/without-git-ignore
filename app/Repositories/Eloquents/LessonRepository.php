@@ -966,7 +966,7 @@ class LessonRepository implements LessonRepositoryInterface
             if ($host == "SCORM") {
                 $index = $lesson->video_url;
                 if (!empty($index)) {
-                    $new_path = str_replace("/public/uploads/scorm/", "", $index);
+                    $new_path = str_replace("uploads/scorm/", "", $index);
                     $folder = explode('/', $new_path)[0] ?? '';
                     $delete_dir = public_path() . "/uploads/scorm/" . $folder;
 

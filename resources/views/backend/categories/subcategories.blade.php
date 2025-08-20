@@ -259,5 +259,5 @@
     @include('backend.partials.delete_modal')
 @endsection
 @push('scripts')
-    <script src="{{asset('public/backend/js/category.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('backend/js/category.js')}}{{assetVersion()}}"></script>
 @endpush

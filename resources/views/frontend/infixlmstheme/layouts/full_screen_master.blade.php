@@ -19,32 +19,33 @@
     <meta property="og:description" content="{{ Settings('meta_description')  }}">
     <meta property="og:image" content="{{asset(Settings('logo') )}}"/>
     <meta property="og:image:type" content="image/png"/>
+    <link rel="stylesheet" href="{{ asset('css/aoraeditor-components.css') }}">
     <link rel="shortcut icon" type="image/x-icon" href="{{getCourseImage(Settings('favicon') )}}">
 
 
     <x-frontend-dynamic-style-color/>
     <x-backend-dynamic-color/>
 
-    <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/fluidplayer.min.css">
+    <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/fluidplayer.min.css">
 
-    {{--    <link rel="stylesheet" href="{{asset('public/backend/css/style.css')}}"/>--}}
-    <link rel="stylesheet" href="{{asset('public/css/preloader.css')}}"/>
+    {{--    <link rel="stylesheet" href="{{asset('backend/css/style.css')}}"/>--}}
+    <link rel="stylesheet" href="{{asset('css/preloader.css')}}"/>
     @if(isRtl())
-        <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/bootstrap.rtl.min.css">
+        <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/bootstrap.rtl.min.css">
     @else
-        <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/bootstrap.min.css">
+        <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/bootstrap.min.css">
     @endif
 
-    <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/app.css">
-    <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/fontawesome.css ">
-    <link rel="stylesheet" href="{{asset('public/backend/css/themify-icons.css')}}"/>
+    <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/app.css">
+    <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/fontawesome.css ">
+    <link rel="stylesheet" href="{{asset('backend/css/themify-icons.css')}}"/>
     @if(isRtl())
-        <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/frontend_style_rtl.css">
+        <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/frontend_style_rtl.css">
     @else
-        <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme') }}/css/frontend_style.css">
+        <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme') }}/css/frontend_style.css">
     @endif
-    <script src="{{asset('public/frontend/infixlmstheme')}}/js/common.js{{assetVersion()}}"></script>
-    {{-- <script src="{{asset('public/frontend/infixlmstheme/js/app.js')}}"></script> --}}
+    <script src="{{asset('frontend/infixlmstheme')}}/js/common.js{{assetVersion()}}"></script>
+    {{-- <script src="{{asset('frontend/infixlmstheme/js/app.js')}}"></script> --}}
     @yield('css')
     <script>
         $(document).on("click", ".play_toggle_btn", function () {
@@ -76,7 +77,7 @@
 @include('preloader')
 
 
-<script src="{{ asset('public/frontend/infixlmstheme') }}/js/fluidplayer.min.js"></script>
+<script src="{{ asset('frontend/infixlmstheme') }}/js/fluidplayer.min.js"></script>
 <input type="hidden" name="base_url" class="base_url" value="{{url('/')}}">
 <input type="hidden" name="csrf_token" class="csrf_token" value="{{csrf_token()}}">
 

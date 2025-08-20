@@ -3,11 +3,11 @@
     {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('frontend.Edit Question')}}
 @endsection
 @section('css')
-    <link href="{{asset('public/backend/css/summernote-bs4.min.css/')}}{{assetVersion()}}" rel="stylesheet">
+    <link href="{{asset('backend/css/summernote-bs4.min.css/')}}{{assetVersion()}}" rel="stylesheet">
 
 @endsection
 @section('js')
-    <script src="{{asset('public/backend/js/summernote-bs4.min.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('backend/js/summernote-bs4.min.js')}}{{assetVersion()}}"></script>
     <script>
         $(document).ready(function () {
             $('.lms_summernote').summernote({

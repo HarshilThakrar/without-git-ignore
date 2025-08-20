@@ -49,7 +49,7 @@ function upload(img) {
         success: function (data) {
             // console.log(data);
             if (data.fail) {
-                $('#show_profile_image').attr('src', url+'/public/demo/user/admin.jpg');
+                $('#show_profile_image').attr('src', url+'demo/user/admin.jpg');
 
                 toastr.error(data.errors['file'], 'Error Alert', {
                         timeOut: 5000
@@ -68,7 +68,7 @@ function upload(img) {
         },
         error: function (xhr, status, error) {
             alert(xhr.responseText);
-            $('#show_profile_image').attr('src', url+'/public/demo/user/admin.jpg');
+            $('#show_profile_image').attr('src', url+'demo/user/admin.jpg');
         }
     });
 }

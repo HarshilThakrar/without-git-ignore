@@ -2096,12 +2096,12 @@ CREATE TABLE `payment_methods` (
 --
 
 INSERT INTO `payment_methods` (`id`, `method`, `type`, `active_status`, `module_status`, `logo`, `created_by`, `updated_by`, `created_at`, `updated_at`) VALUES
-(1, 'Sslcommerz', 'System', 1, 1, 'public/demo/gateway/ssl.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
-(2, 'PayPal', 'System', 1, 1, 'public/demo/gateway/paypal.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
-(3, 'Stripe', 'System', 1, 1, 'public/demo/gateway/stripe.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
-(4, 'PayStack', 'System', 1, 1, 'public/demo/gateway/paystack.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
-(5, 'RazorPay', 'System', 1, 1, 'public/demo/gateway/razorpay.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
-(6, 'PayTM', 'System', 1, 1, 'public/demo/gateway/paytm.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
+(1, 'Sslcommerz', 'System', 1, 1, 'demo/gateway/ssl.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
+(2, 'PayPal', 'System', 1, 1, 'demo/gateway/paypal.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
+(3, 'Stripe', 'System', 1, 1, 'demo/gateway/stripe.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
+(4, 'PayStack', 'System', 1, 1, 'demo/gateway/paystack.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
+(5, 'RazorPay', 'System', 1, 1, 'demo/gateway/razorpay.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
+(6, 'PayTM', 'System', 1, 1, 'demo/gateway/paytm.png', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
 (7, 'Bank Payment', 'System', 1, 1, '', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
 (8, 'Offline Payment', 'System', 1, 1, '', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50'),
 (9, 'Wallet', 'System', 1, 1, '', 1, 1, '2021-02-17 07:17:50', '2021-02-17 07:17:50');
@@ -51002,7 +51002,7 @@ CREATE TABLE `users` (
   `currency_id` int(10) UNSIGNED NOT NULL DEFAULT '112',
   `special_commission` int(11) NOT NULL DEFAULT '1',
   `payout` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'Paypal',
-  `payout_icon` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'public/uploads/payout/pay_1.png',
+  `payout_icon` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'uploads/payout/pay_1.png',
   `payout_email` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'demo@paypal.com',
   `referral` varchar(10) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `added_by` tinyint(1) NOT NULL DEFAULT '0',

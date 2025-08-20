@@ -5,7 +5,7 @@
     use Modules\SystemSetting\Entities\SocialLink;
 @endphp
 
-<link rel="stylesheet" href="{{asset('public/frontend/infixlmstheme/css/homepageV7/footer-v7.css')}}">
+<link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/homepageV7/footer-v7.css')}}">
 @php
     $newsletterSetting = Cache::rememberForever('newsletterSetting_' . SaasDomain(), function () {
             return DB::table('newsletter_settings')
@@ -149,7 +149,7 @@
                 <div class="footer-wraper">
                     <div class="row align-items-center">
                         <div class="col-lg-3 col-sm-6">
-                            <div class="contact d-flex align-items-center">
+                            <div class="contact flex align-items-center">
                                 <div class="icon">
                                     <svg width="44" height="56" viewBox="0 0 44 56" fill="none"
                                          xmlns="http://www.w3.org/2000/svg">
@@ -187,17 +187,19 @@
                             </div>
                         </div>
                         <div class="col-lg-3 col-sm-6">
-                            <h4 class="text-uppercase currentColor">{{__('frontend.Payment Method')}}</h4>
-                            @foreach($payment_methods as $method)
-                                @php
-                                    if(empty($method->logo)){
-                                        continue;
-                                    }
-                                @endphp
-                                <img src="{{asset($method->logo)}}" class="payment-methods" alt="{{$method->method}}">
+    <h4 class="text-uppercase currentColor">{{ __('frontend.Payment Method') }}</h4>
+    <div class="payment-images-container" style="display: flex; gap: 10px; flex-wrap: wrap;">
+        @foreach($payment_methods as $method)
+            @php
+                if(empty($method->logo)){
+                    continue;
+                }
+            @endphp
+            <img src="{{ asset($method->logo) }}" class="payment-methods" alt="{{ $method->method }}">
+        @endforeach
+    </div>
+</div>
 
-                            @endforeach
-                        </div>
                     </div>
                 </div>
             </div>

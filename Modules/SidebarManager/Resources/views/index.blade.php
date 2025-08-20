@@ -1,7 +1,7 @@
 @extends('backend.master')
 @push('styles')
-    <link rel="stylesheet" href="{{asset('Modules/SidebarManager/Resources/assets/css/style.css')}}"/>
-    <link rel="stylesheet" href="{{asset('Modules/SidebarManager/Resources/assets/css/icon-picker.css')}}"/>
+    <link rel="stylesheet" href="{{ asset('modules/sidebarmanager/css/style.css') }}">
+    <link rel="stylesheet" href="{{asset('modules/sidebarmanager/css/icon-picker.css')}}"/>
 @endpush
 
 @section('mainContent')
@@ -241,7 +241,7 @@
 
 @push('scripts')
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
-    <script src="{{asset('Modules/SidebarManager/Resources/assets/js/icon-picker.js')}}"></script>
+    <script src="{{asset('modules/sidebarmanager/js/icon-picker.js')}}"></script>
 
     <script>
         $(document).on('mouseover', 'body', function () {

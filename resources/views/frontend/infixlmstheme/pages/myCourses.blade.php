@@ -93,7 +93,7 @@
     </style>
 @endsection
 @section('js')
-    <script src="{{ asset('public/frontend/infixlmstheme/js/my_course.js') }}"></script>
+    <script src="{{ asset('frontend/infixlmstheme/js/my_course.js') }}"></script>
 
     <script>
         $(document).ready(function () {

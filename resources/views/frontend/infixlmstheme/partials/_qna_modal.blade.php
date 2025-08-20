@@ -1,4 +1,4 @@
-<link href="{{asset('public/backend/css/summernote-bs4.min.css')}}{{assetVersion()}}" rel="stylesheet">
+<link href="{{asset('backend/css/summernote-bs4.min.css')}}{{assetVersion()}}" rel="stylesheet">
 <style>
     .cs_modal .modal-body p {
         text-align: unset;
@@ -63,7 +63,7 @@
 <input type="hidden" id="success_msg" value="{{__('common.Success')}}">
 @if (Settings('real_time_qa_update') == 1)
 
-    <script src="{{asset('public/js/pusher.min.js')}}"></script>
+    <script src="{{asset('js/pusher.min.js')}}"></script>
 
     <script>
 

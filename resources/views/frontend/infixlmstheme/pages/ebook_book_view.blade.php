@@ -64,7 +64,7 @@
                         links: [{
                             rel: 'stylesheet',
                             href: url +
-                                '/public/backend/vendors/font_awesome/css/all.min.css'
+                                'backend/vendors/font_awesome/css/all.min.css'
                         }],
                         script: url + '/Modules/ELibrary/Resources/assets/filpbook/js/default-book-view.js',
                         sounds: {

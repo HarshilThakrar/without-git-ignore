@@ -4,7 +4,7 @@
     {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | @lang('frontend.Payment Success')
 @endsection
 @section('js')
-    <script src="{{asset('public/frontend/infixlmstheme/js/lottie-player.min.js')}}"></script>
+    <script src="{{asset('frontend/infixlmstheme/js/lottie-player.min.js')}}"></script>
     <script>
     </script>
 @endsection
@@ -91,7 +91,7 @@
             padding-bottom: 80px;
         }
     </style>
-    <link rel="stylesheet" href="{{themeAsset('css/sections/homepage_v7.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/sections/homepage_v7.css')}}">
 
 @endsection
 @section('mainContent')
@@ -105,7 +105,7 @@
                         <div class="text-center">
                             <div class="success-image">
                                 <lottie-player
-                                    src="{{asset('public/frontend/infixlmstheme/img/success-animation.json')}}"
+                                    src="{{asset('frontend/infixlmstheme/img/success-animation.json')}}"
                                     background="transparent" speed="1"
                                     direction="1" mode="normal" loop autoplay>
                                 </lottie-player>

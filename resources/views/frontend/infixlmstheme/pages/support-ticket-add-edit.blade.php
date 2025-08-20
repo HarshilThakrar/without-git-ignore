@@ -4,10 +4,10 @@
 @endsection
 @section('css')
 
-    <link rel="stylesheet" href="{{asset('public/frontend/infixlmstheme/css/support.css')}}{{assetVersion()}}">
+    <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/support.css')}}{{assetVersion()}}">
 @endsection
 @section('js')
-    <script src="{{asset('public/frontend/infixlmstheme/js/support.js')}}{{assetVersion()}}"></script>
+    <script src="{{asset('frontend/infixlmstheme/js/support.js')}}{{assetVersion()}}"></script>
 @endsection
 
 @section('mainContent')

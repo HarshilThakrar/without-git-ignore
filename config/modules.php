@@ -76,6 +76,7 @@ return [
         | Here you may update the modules assets path.
         |
         */
+        'app_folder' => 'app',
 
         'assets' => public_path('modules'),
         /*

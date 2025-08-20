@@ -12,4 +12,3 @@ if (isModuleActive('LmsSaas') || isModuleActive('LmsSaasMD')) {
 } else {
     require('tenant.php');
 }
-

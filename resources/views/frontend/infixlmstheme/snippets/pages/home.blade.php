@@ -3,7 +3,7 @@
     data-type="component-text"
     data-preview="{{!function_exists('themeAsset')?'':themeAsset('img/snippets/preview/home/7.jpg')}}"
     data-aoraeditor-title="Homepage Default" data-aoraeditor-categories="Home Page">
-    <link rel="stylesheet" href="{{themeAsset('css/sections/homepage_v7.css')}}">
+    <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/sections/homepage_v7.css')}}">
     @if(Settings('frontend_global_color_scheme')=="no" || !Settings('frontend_global_color_scheme'))
         <style>
             :root {

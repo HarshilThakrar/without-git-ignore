@@ -12,11 +12,11 @@
 
                 @if ($paginator->onFirstPage())
                     <li class="paginations-list disabled"><a href="#" class="paginations-links prev">
-                            <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                            <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                         </a></li>
                 @else
                     <li class="paginations-list"><a href="{{ $paginator->previousPageUrl() }}" class="prev paginations-links">
-                            <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                            <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                         </a></li>
                 @endif
 
@@ -51,11 +51,11 @@
 
                 @if ($paginator->hasMorePages())
                     <li class="paginations-list"><a href="{{ $paginator->nextPageUrl() }}" class="paginations-links next">
-                            <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                            <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                         </a></li>
                 @else
                     <li class="paginations-list disabled"><a href="#" class="paginations-links">
-                            <img src="{{asset('public/frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
+                            <img src="{{asset('frontend/infixlmstheme/svg/pagination_arrow.svg')}}" alt="">
                         </a>
                     </li>
                 @endif

@@ -8,7 +8,7 @@
 @endsection
 
 @section('js')
-    <script src="{{ asset('public/frontend/infixlmstheme/js/become_placement_partner.js') }}"></script>
+    <script src="{{ asset('frontend/infixlmstheme/js/become_placement_partner.js') }}"></script>
 
     @if ($errors->any())
         <script>

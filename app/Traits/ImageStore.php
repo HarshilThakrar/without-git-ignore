@@ -20,7 +20,7 @@ trait ImageStore
     {
         if (config('app.demo_mode')) {
             Toastr::warning('For Demo mode, some features are disabled');
-            return 'public/assets/course/no_image.png';
+            return 'assets/course/no_image.png';
         }
 
         if (!isset($image)) {
