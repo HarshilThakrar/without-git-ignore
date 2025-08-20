@@ -95,7 +95,7 @@
     .hero{padding:72px 0 32px;text-align:center}
     .hero h1{font-size:clamp(32px,4vw,56px);margin:12px 0}
     .lead{font-size:1.1rem;color:var(--muted)}
-    .hero button{margin-top:20px;padding:14px 24px;border-radius:14px;border:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;cursor:pointer}
+    .hero button{margin-top:20px;padding:14px 24px;border-radius:14px;border:0;background:linear-gradient(135deg, rgb(242, 169, 75), rgb(252, 99, 10));color:#fff;font-weight:700;cursor:pointer}
 
     /* Categories */
     .section{padding:40px 0}
@@ -113,7 +113,7 @@
     .card .body h3{margin:0 0 6px;font-weight:700;font-size:1.05rem}
     .card .body p{color:var(--muted);font-size:.9rem;margin:4px 0}
     .card .footer{padding:16px;border-top:1px solid rgba(0,0,0,.06);display:flex;justify-content:space-between;align-items:center}
-    .card .footer .btn{padding:8px 12px;border-radius:12px;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;border:0;font-weight:700;cursor:pointer}
+    .card .footer .btn{padding:8px 12px;border-radius:12px;background:linear-gradient(135deg, rgb(242, 169, 75), rgb(252, 99, 10));color:#fff;border:0;font-weight:700;cursor:pointer}
 
     /* Mentors */
     .mentors{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -156,7 +156,7 @@
     <h2>Featured Internships</h2>
     <div class="grid">
       <div class="card">
-        <div class="thumb"><img src="https://via.placeholder.com/400x200" alt="Company 1"></div>
+        <div class="thumb"><img src="uploads/download (2).png" alt="Company 1"></div>
         <div class="body">
           <h3>Frontend Developer @ ABC Corp</h3>
           <p>Duration: 3 months | Stipend: ₹15,000/month</p>
@@ -166,7 +166,7 @@
       </div>
 
       <div class="card">
-        <div class="thumb"><img src="https://via.placeholder.com/400x200" alt="Company 2"></div>
+        <div class="thumb"><img src="uploads/ivish.jpg" alt="Company 2"></div>
         <div class="body">
           <h3>Data Analyst Intern @ XYZ Inc</h3>
           <p>Duration: 2 months | Stipend: ₹10,000/month</p>
@@ -176,7 +176,7 @@
       </div>
 
       <div class="card">
-        <div class="thumb"><img src="https://via.placeholder.com/400x200" alt="Company 3"></div>
+        <div class="thumb"><img src="uploads/office beacon.jpg" alt="Company 3"></div>
         <div class="body">
           <h3>UI/UX Designer @ DesignHub</h3>
           <p>Duration: 3 months | Stipend: ₹12,000/month</p>

@@ -111,7 +111,7 @@
     .search{display:flex; gap:10px; margin-top:22px}
     .search input{flex:1; padding:14px 16px; border-radius:14px; border:2px solid rgba(11,11,14,0.1); background:#fdfdfd; color:var(--text); outline:none}
     .search input:focus{box-shadow:var(--ring); border-color:rgba(124,92,255,.5)}
-    .search button{padding:14px 18px; border-radius:14px; border:0; font-weight:700; background:linear-gradient(90deg, var(--brand), var(--brand-2)); color:#07121c}
+    .search button{padding:14px 18px; border-radius:14px; border:0; font-weight:700; background:linear-gradient(135deg, rgb(242, 169, 75), rgb(252, 99, 10));; color:#07121c}
     .hero-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px}
     .stat{background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:16px}
     .stat h3{margin:2px 0 6px; font-size:1.3rem}
@@ -234,37 +234,26 @@
   <!-- Categories -->
   <section class="section">
     <div class="container">
-      <h2>Popular Categories</h2>
-      <p class="sub">Pick a track and start learning today.</p>
-      <div class="cats">
-        <a class="cat" href="#">
-          <span class="ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM4 10h10v4H4zM4 16h16v4H4z"/></svg>
-          </span>
-          <div>
-            <strong>Web Development</strong>
-            <div class="sub">HTML, CSS, JS, Laravel</div>
-          </div>
-        </a>
-        <a class="cat" href="#">
-          <span class="ico">
-            <svg viewBox="0 0 24 24"><path d="M12 2l7 4v6c0 5-3.5 9.74-7 10-3.5-.26-7-5-7-10V6l7-4z"/></svg>
-          </span>
-          <div>
-            <strong>Data Science</strong>
-            <div class="sub">Python, ML, AI</div>
-          </div>
-        </a>
-        <a class="cat" href="#">
-          <span class="ico"><svg viewBox="0 0 24 24"><path d="M3 5h18v4H3zm0 5h18v4H3zm0 5h12v4H3z"/></svg></span>
-          <div><strong>UI/UX Design</strong><div class="sub">Figma, Design Systems</div></div>
-        </a>
-        <a class="cat" href="#"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></span><div><strong>Mobile Apps</strong><div class="sub">Flutter, React Native</div></div></a>
-        <a class="cat" href="#"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l9 6-9 6-9-6 9-6zm0 12l9 6-9 6-9-6 9-6z"/></svg></span><div><strong>Cloud & DevOps</strong><div class="sub">AWS, Docker</div></div></a>
-        <a class="cat" href="#"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zM4 12a8 8 0 1116 0 8 8 0 01-16 0z"/></svg></span><div><strong>Career</strong><div class="sub">Interview, Resume</div></div></a>
-      </div>
+        <h2>Popular Categories</h2>
+        <p class="sub">Pick a track and start learning today.</p>
+        <div class="cats">
+            @foreach($categories as $category)
+              @php
+                $name = json_decode($category->name);
+                $icon = json_decode($category->icon_svg);       // decode SVG JSON
+                $desc = json_decode($category->description);    // decode description JSON
+              @endphp
+                <a class="cat" href="#">
+                    <img src="{{ asset('' . $category->image) }}" alt="{{ $category->name }}" class="ico" aria-hidden="true">
+                    <div>
+                        <strong>{{ json_decode($category->name)->en ?? 'No Name' }}</strong>
+                    </div>
+                </a>
+            @endforeach
+        </div>
     </div>
-  </section>
+</section>
+
 
   <!-- Featured Courses -->
   <section id="courses" class="section">

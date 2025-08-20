@@ -95,7 +95,7 @@
     .hero h1{font-size:clamp(28px,4vw,48px);margin:12px 0}
     .search-bar{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;justify-content:center}
     .search-bar input, .search-bar select{padding:12px 16px;border-radius:12px;border:1px solid rgba(0,0,0,.12);outline:none;flex:1;min-width:180px}
-    .search-bar button{padding:12px 20px;border-radius:12px;border:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;cursor:pointer}
+    .search-bar button{padding:12px 20px;border-radius:12px;border:0;background:linear-gradient(135deg, rgb(242, 169, 75), rgb(252, 99, 10));color:#fff;font-weight:700;cursor:pointer}
 
     /* Filters & Grid */
     .section{padding:40px 0}
@@ -110,7 +110,7 @@
     .job-card .body{padding:0 16px 16px;display:flex;flex-wrap:wrap;gap:6px}
     .job-card .body .tag{padding:4px 10px;border-radius:999px;background:rgba(124,92,255,.08);color:var(--brand);font-size:.78rem;font-weight:600}
     .job-card .footer{margin-top:auto;padding:12px 16px;border-top:1px solid rgba(0,0,0,.06);display:flex;justify-content:space-between;align-items:center}
-    .job-card .footer .btn{padding:6px 10px;border-radius:12px;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;border:0;cursor:pointer}
+    .job-card .footer .btn{padding:6px 10px;border-radius:12px;background:linear-gradient(135deg, rgb(242, 169, 75), rgb(252, 99, 10));color:#fff;font-weight:700;border:0;cursor:pointer}
 
     /* Pagination */
     .pagination{display:flex;gap:8px;justify-content:center;margin-top:32px}
@@ -145,7 +145,7 @@
     <div class="jobs-grid">
       <div class="job-card">
         <div class="top">
-          <img src="" alt="Company 1">
+          <img src="uploads/download (2).png" alt="Company 1">
           <div class="info">
             <h3>Frontend Developer @ ABC Corp</h3>
             <p>Remote | ₹15,000/month | 3 Months</p>
@@ -160,7 +160,7 @@
 
       <div class="job-card">
         <div class="top">
-          <img src="" alt="Company 2">
+          <img src="uploads/ivish.jpg" alt="Company 2">
           <div class="info">
             <h3>Data Analyst Intern @ XYZ Inc</h3>
             <p>On-site | ₹12,000/month | 2 Months</p>
@@ -174,7 +174,7 @@
 
       <div class="job-card">
         <div class="top">
-          <img src="" alt="Company 3">
+          <img src="uploads/office beacon.jpg" alt="Company 3">
           <div class="info">
             <h3>UI/UX Designer @ DesignHub</h3>
             <p>Remote | ₹12,000/month | 3 Months</p>
