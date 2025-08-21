@@ -1,0 +1,2 @@
+<div class="profile_info"><img src="<?php echo e(getProfileImage($query->image,$query->name)); ?>" alt="<?php echo e($query->name); ?>"></div>
+<?php /**PATH F:\sarvakshetra\resources\views/backend/partials/_td_image.blade.php ENDPATH**/ ?>
