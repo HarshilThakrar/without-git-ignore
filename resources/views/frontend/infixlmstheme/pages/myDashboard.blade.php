@@ -1,12 +1,10 @@
 @extends(theme('layouts.dashboard_master'))
 @section('title')
-    {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('common.Dashboard')}}
+    {{Settings('site_title')  ? Settings('site_title')  : ''}} | {{__('common.Dashboard')}}
 @endsection
 @section('css')
     <link href="{{asset('frontend/infixlmstheme/css/class_details.css')}}{{assetVersion()}}" rel="stylesheet"/>
-
 @endsection
-
 @section('mainContent')
     @if(auth()->user()->student_type == 'membership')
         <x-my-membership-dashboard-page-section/>

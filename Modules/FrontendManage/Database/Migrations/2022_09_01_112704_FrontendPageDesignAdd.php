@@ -22,7 +22,7 @@ class FrontendPageDesignAdd extends Migration
 
     public function container($details, $title = '', $subtitle = '')
     {
-        $imagePath = asset('frontend/infixlmstheme/img/new_bread_crumb_bg.png');
+        $imagePath = asset('public/frontend/infixlmstheme/img/new_bread_crumb_bg.png');
 
         $html = "
     <div class='row'>

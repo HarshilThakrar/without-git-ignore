@@ -9,10 +9,10 @@ use App\Listeners\ListenOneToOneConnection;
 use Illuminate\Auth\Events\Registered;
 use Illuminate\Auth\Listeners\SendEmailVerificationNotification;
 use Illuminate\Foundation\Support\Providers\EventServiceProvider as ServiceProvider;
-use Modules\Affiliate\Events\CheckAffiliateLink;
-use Modules\Affiliate\Events\ReferralPayment;
-use Modules\Affiliate\Listeners\CheckAffiliateLinkListener;
-use Modules\Affiliate\Listeners\ReferralPaymentListener;
+// use Modules\Affiliate\Events\CheckAffiliateLink;
+// use Modules\Affiliate\Events\ReferralPayment;
+// use Modules\Affiliate\Listeners\CheckAffiliateLinkListener;
+// use Modules\Affiliate\Listeners\ReferralPaymentListener;
 use Modules\Group\Listeners\GroupMemberCreateListener;
 use App\Observers\CheckoutObserver;
 use Modules\Payment\Entities\Checkout;
@@ -35,12 +35,12 @@ class EventServiceProvider extends ServiceProvider
         ], GroupMemberCreate::class => [
             GroupMemberCreateListener::class,
         ],
-        CheckAffiliateLink::class => [
-            CheckAffiliateLinkListener::class,
-        ],
-        ReferralPayment::class => [
-            ReferralPaymentListener::class
-        ]
+        // CheckAffiliateLink::class => [
+        //     CheckAffiliateLinkListener::class,
+        // ],
+        // ReferralPayment::class => [
+        //     ReferralPaymentListener::class
+        // ]
 
 
     ];

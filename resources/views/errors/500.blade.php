@@ -1,5 +1,5 @@
 @extends('errors.layout')
-@section('title'){{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{ __('Server Error')}} @endsection
+@section('title'){{Settings('site_title')  ? Settings('site_title')  : 'Sarvakshetra'}} | {{ __('Server Error')}} @endsection
 @section('css') @endsection
 @section('js') @endsection
 

@@ -2,9 +2,9 @@
 
 return [
     'format'           => 'A4',
-    'author'           => 'Infix LMS',
+    'author'           => 'Sarvakshetra',
     'subject'          => '',
     'keywords'         => '', // Separate values with comma
-    'creator'          => 'Infix LMS',
+    'creator'          => 'Sarvakshetra',
     'display_mode'     => 'fullpage'
 ];

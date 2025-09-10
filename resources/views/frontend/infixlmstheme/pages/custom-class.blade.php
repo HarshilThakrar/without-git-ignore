@@ -1,6 +1,6 @@
 @extends(theme('layouts.full_screen_master'))
 @section('title')
-    {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{ $course->title}}
+    {{Settings('site_title')  ? Settings('site_title')  : ''}} | {{ $course->title}}
 @endsection
 @section('css')
     <link href="{{asset('frontend/infixlmstheme/css/full_screen.css')}}{{assetVersion()}}" rel="stylesheet"/>

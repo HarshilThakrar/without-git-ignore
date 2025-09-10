@@ -8,7 +8,7 @@
 @endsection
 @section('mainContent')
     <link rel="stylesheet"
-          href="{{asset('css/tagsinput.css')}}{{assetVersion()}}"/>
+          href="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.css')}}{{assetVersion()}}"/>
 
     {!! generateBreadcrumb() !!}
 
@@ -238,13 +238,13 @@
             </div>
         </div>
     </section>
-    <script src="{{asset('backend/js/blog_list.js')}}"></script>
+    <script src="{{asset('public/backend/js/blog_list.js')}}"></script>
 
 @endsection
 
 @push('scripts')
 
-    <script src="{{asset('js/tagsinput.js')}}"></script>
+    <script src="{{asset('Modules/Blog/Resources/views/assets/taginput/tagsinput.js')}}"></script>
 
     <script>
         dataTableOptions.columns = [

@@ -27,19 +27,17 @@
     <link rel="stylesheet" href="{{ asset('backend/css/themify-icons.css') }}{{ assetVersion() }}"/>
 
 
-    <link rel="stylesheet" href="{{ asset('css/fontawesome.css') }}"
+    <link rel="stylesheet" href="{{ asset('Modules/AoraPageBuilder/Resources/assets/css/fontawesome.css') }}"
           data-type="aoraeditor-style"/>
 
-    <link rel="stylesheet" href="{{ asset('css/aoraeditor.css') }}"
+    <link rel="stylesheet" href="{{ asset('Modules/AoraPageBuilder/Resources/assets/css/aoraeditor.css') }}"
           data-type="aoraeditor-style"/>
-    <link rel="stylesheet" href="{{ asset('css/aoraeditor-components.css') }}">
+    <link rel="stylesheet" href="{{ asset('Modules/AoraPageBuilder/Resources/assets/css/aoraeditor-components.css') }}"
+          data-type="aoraeditor-style"/>
 
 
-
-    <!-- <link rel="stylesheet" type="text/css" data-type="aoraeditor-style"
-          href="{{ asset('Modules/AoraPageBuilder/Resources/assets/css/style.css') }}"> -->
-
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    <link rel="stylesheet" type="text/css" data-type="aoraeditor-style"
+          href="{{ asset('Modules/AoraPageBuilder/Resources/assets/css/style.css') }}">
 
     {{--    <link rel="stylesheet" type="text/css" data-type="aoraeditor-style" --}}
     {{--          href="{{asset('Modules/AoraPageBuilder/Resources/assets/css')}}/style1.css"> --}}
@@ -60,7 +58,7 @@
                   data-type="aoraeditor-style"/>
         @else
             <link rel="stylesheet"
-                  href="{{ asset('css/bootstrap.min.css') }}{{ assetVersion() }}"
+                  href="{{ asset('Modules/AoraPageBuilder/Resources/assets/css/bootstrap.min.css') }}{{ assetVersion() }}"
                   data-type="aoraeditor-style"/>
         @endif
         <link rel="stylesheet"
@@ -80,7 +78,7 @@
 
         <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme/css/mega_menu.css') }}">
 
-        {{-- <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme/css/sections/base.css') }}"
+        {{-- <link rel="stylesheet" href="{{ asset('public/frontend/infixlmstheme/css/sections/base.css') }}"
               data-type="aoraeditor-style"> --}}
 
 
@@ -96,11 +94,11 @@
         <link rel="stylesheet" type="text/css" data-type="aoraeditor-style"
               href="{{ asset('frontend/infixlmstheme/css/frontend_style.css') . assetVersion() }}">
 
-        {{-- <link rel="stylesheet" href="{{ asset('frontend/edume') }}/css/nice-select.css"> --}}
+        {{-- <link rel="stylesheet" href="{{ asset('public/frontend/edume') }}/css/nice-select.css"> --}}
         <link rel="stylesheet" href="{{ asset('frontend/edume') }}/css/zeynep.min.css">
-        {{--        <link rel="stylesheet" href="{{ asset('frontend/edume') }}/css/slick.css">--}}
+        {{--        <link rel="stylesheet" href="{{ asset('public/frontend/edume') }}/css/slick.css">--}}
 
-        {{-- <link rel="stylesheet" href="{{ asset('frontend/edume') }}/css/slicknav.css"> --}}
+        {{-- <link rel="stylesheet" href="{{ asset('public/frontend/edume') }}/css/slicknav.css"> --}}
 
         <link rel="stylesheet" href="{{ asset('frontend/edume') }}/css/style.css"/>
         <link rel="stylesheet" href="{{ asset('frontend/edume') }}/css/dynamic_page.css"/>
@@ -203,19 +201,19 @@
 </div>
 
 
-<script type="text/javascript" src="{{ asset('js/bootstrap.min.js') }}">
+<script type="text/javascript" src="{{ asset('Modules/AoraPageBuilder/Resources/assets/js/bootstrap.min.js') }}">
 </script>
-<script type="text/javascript" src="{{ asset('js/jquery-ui.min.js') }}">
+<script type="text/javascript" src="{{ asset('Modules/AoraPageBuilder/Resources/assets/js/jquery-ui.min.js') }}">
 </script>
-<script type="text/javascript" src="{{ asset('js/ckeditor.js') }}"></script>
+<script type="text/javascript" src="{{ asset('Modules/AoraPageBuilder/Resources/assets/js/ckeditor.js') }}"></script>
 <script type="text/javascript"
-        src="{{asset('js/form-builder.min.js')}}"></script>
+        src="{{asset('Modules/AoraPageBuilder/Resources/assets/js/form-builder.min.js')}}"></script>
 <script type="text/javascript"
-        src="{{asset('js/form-render.min.js')}}"></script>
-<script type="text/javascript" src="{{ asset('js/aoraeditor.js') }}"></script>
+        src="{{asset('Modules/AoraPageBuilder/Resources/assets/js/form-render.min.js')}}"></script>
+<script type="text/javascript" src="{{ asset('Modules/AoraPageBuilder/Resources/assets/js/aoraeditor.js') }}"></script>
 
 <script type="text/javascript"
-        src="{{ asset('js/aoraeditor-components.js') }}"></script>
+        src="{{ asset('Modules/AoraPageBuilder/Resources/assets/js/aoraeditor-components.js') }}"></script>
 
 
 @yield('scripts')

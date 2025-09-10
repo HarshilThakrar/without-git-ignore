@@ -78,9 +78,7 @@ if (!function_exists('getCourseImage')) {
         if (File::exists($path)) {
             return asset($path);
         } else {
-            return asset(currentTheme() == 'wetech' ? 'public/frontend/wetech/img/default/course.png' : 'badges/registration/2.png
-Request Method
-GETassets/course/no_image.png');
+            return asset(currentTheme() == 'wetech' ? 'frontend/wetech/img/default/course.png' : 'assets/course/no_image.png');
         }
     }
 }
@@ -91,7 +89,7 @@ if (!function_exists('getQuizImage')) {
         if (File::exists($path)) {
             return asset($path);
         } else {
-            return asset(currentTheme() == 'wetech' ? 'public/frontend/wetech/img/default/course.png' : 'assets/course/no_image.png');
+            return asset(currentTheme() == 'wetech' ? 'frontend/wetech/img/default/course.png' : 'assets/course/no_image.png');
         }
     }
 }
@@ -101,7 +99,7 @@ if (!function_exists('getVirtualClassImage')) {
         if (File::exists($path)) {
             return asset($path);
         } else {
-            return asset(currentTheme() == 'wetech' ? 'public/frontend/wetech/img/default/virtual_class.png' : 'assets/course/no_image.png');
+            return asset(currentTheme() == 'wetech' ? 'frontend/wetech/img/default/virtual_class.png' : 'assets/course/no_image.png');
         }
     }
 }
@@ -112,7 +110,7 @@ if (!function_exists('getForumImage')) {
         if (File::exists($path)) {
             return asset($path);
         } else {
-            return asset(currentTheme() == 'wetech' ? 'public/frontend/wetech/img/default/forum.png' : 'assets/course/no_image.png');
+            return asset(currentTheme() == 'wetech' ? 'frontend/wetech/img/default/forum.png' : 'assets/course/no_image.png');
         }
 
     }
@@ -123,7 +121,7 @@ if (!function_exists('getBlogImage')) {
         if (File::exists($path)) {
             return asset($path);
         } else {
-            return asset(currentTheme() == 'wetech' ? 'public/frontend/wetech/img/default/news.png' : 'assets/course/no_image.png');
+            return asset(currentTheme() == 'wetech' ? 'frontend/wetech/img/default/news.png' : 'assets/course/no_image.png');
 
         }
     }
@@ -674,7 +672,7 @@ if (!function_exists('themeAsset')) {
             } else {
                 $theme = 'infixlmstheme';
             }
-            $path = 'public/frontend/' . $theme . '/' . $fileName;
+            $path = 'frontend/' . $theme . '/' . $fileName;
             return asset($path);
         } catch (Exception $e) {
             return '';

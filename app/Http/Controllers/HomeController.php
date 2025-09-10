@@ -59,6 +59,7 @@ class HomeController extends Controller
             $currentYear = Carbon::now()->year;
             $currentMonth = Carbon::now()->month;
             $data = [];
+            
 
             // Recent enrollments
             $recentEnrollQuery = CourseEnrolled::query()

@@ -1,6 +1,6 @@
 @extends('backend.master')
 @push('styles')
-    <link rel="stylesheet" href="{{asset('backend/css/student_list.css')}}{{assetVersion()}}"/>
+    <link rel="stylesheet" href="{{asset('public/backend/css/student_list.css')}}{{assetVersion()}}"/>
 @endpush
 
 @section('table')
@@ -155,5 +155,5 @@
 
     </script>
     <script type="application/javascript"
-            src="{{asset('backend/js/instructor_list.js')}}{{assetVersion()}}"></script>
+            src="{{asset('public/backend/js/instructor_list.js')}}{{assetVersion()}}"></script>
 @endpush

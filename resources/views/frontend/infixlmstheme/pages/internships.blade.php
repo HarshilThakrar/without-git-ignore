@@ -3,7 +3,7 @@
 @extends(theme('layouts.master'))
 
 @section('title')
-    {{ Settings('site_title') ? Settings('site_title') : 'Infix LMS' }} | {{ __('Our Learners') }}
+    {{ Settings('site_title') ? Settings('site_title') : '' }} | {{ __('Our Learners') }}
 @endsection
 
 @section('css')
@@ -106,7 +106,7 @@
     /* Internship cards */
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-soft);display:flex;flex-direction:column}
-    .card .thumb{position:relative;overflow:hidden}
+    .card .thumb{position:relative;overflow:hidden;width: 100%;height: 300px;}
     .card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s ease}
     .card:hover .thumb img{transform:scale(1.06)}
     .card .body{padding:16px}
@@ -205,6 +205,194 @@
       <div class="saying"><p>“Practical projects improved my skills and confidence!” – Rohan</p></div>
     </div>
   </section>
+
+
+  <section id="why-us" class="py-20 bg-gray-50">
+  <div class="container mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    
+    <!-- Text Content -->
+    <div>
+      <h2 class="text-5xl font-extrabold mb-6">Why Choose <span class="text-blue-600">Sarvakshetra?</span></h2>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Sarvakshetra is more than just a learning platform – it’s a career accelerator.  
+        With industry experts, live projects, and placement opportunities,  
+        we transform learners into professionals ready for tomorrow.
+      </p>
+      <ul class="space-y-4 text-left text-lg text-gray-800">
+        <li>✅ Industry-Driven Learning</li>
+        <li>✅ Mentorship from Experts</li>
+        <li>✅ Proven Track Record</li>
+      </ul>
+    </div>
+
+    <!-- Image -->
+    <div>
+      <img src="https://source.unsplash.com/600x400/?team,success" alt="Why Us" class="rounded-xl shadow-lg">
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="benefits" class="py-20 bg-white">
+  <div class="container mx-auto max-w-6xl text-center">
+    <h2 class="text-5xl font-extrabold mb-10">Exclusive <span class="text-green-600">Benefits</span> for You</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+      
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/100x100/?book,learning" class="mx-auto mb-4" alt="Courses">
+        <h3 class="text-2xl font-bold mb-2">Structured Courses</h3>
+        <p>Step-by-step learning with practical assignments for real-world knowledge.</p>
+      </div>
+
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/100x100/?mentor,teacher" class="mx-auto mb-4" alt="Mentorship">
+        <h3 class="text-2xl font-bold mb-2">1-on-1 Mentorship</h3>
+        <p>Personal sessions with industry mentors to guide your career growth.</p>
+      </div>
+
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/100x100/?project,work" class="mx-auto mb-4" alt="Projects">
+        <h3 class="text-2xl font-bold mb-2">Live Projects</h3>
+        <p>Work on real company projects and build a professional portfolio.</p>
+      </div>
+
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/100x100/?community,network" class="mx-auto mb-4" alt="Community">
+        <h3 class="text-2xl font-bold mb-2">Community Access</h3>
+        <p>Be part of a strong network of learners, mentors, and recruiters.</p>
+      </div>
+
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/100x100/?reward,trophy" class="mx-auto mb-4" alt="Rewards">
+        <h3 class="text-2xl font-bold mb-2">Contests & Rewards</h3>
+        <p>Showcase your skills, win rewards, and get noticed by companies.</p>
+      </div>
+
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/100x100/?job,career" class="mx-auto mb-4" alt="Placement">
+        <h3 class="text-2xl font-bold mb-2">Placement Assistance</h3>
+        <p>Resume building, mock interviews, and direct job opportunities.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="earn-with-us" class="py-24 bg-gray-50">
+  <div class="container mx-auto max-w-6xl text-center">
+    <h2 class="text-5xl font-extrabold mb-8 text-gray-800">How to <span class="text-green-600">Earn With Us</span></h2>
+    <p class="text-lg text-gray-700 mb-12 leading-relaxed">
+      Sarvakshetra isn’t just about learning – it’s about creating real income opportunities.  
+      Here’s how you can leverage our platform to earn while you grow:
+    </p>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-left">
+      
+      <!-- Step 1 -->
+      <div class="bg-white rounded-xl p-8 shadow hover:shadow-lg transition">
+        <img src="https://source.unsplash.com/100x100/?idea,brainstorm" alt="Step 1" class="mb-4 mx-auto">
+        <h3 class="text-2xl font-semibold mb-2">1. Join Our Network</h3>
+        <p>Create your account and get access to our community of learners, mentors, and companies offering tasks and projects.</p>
+      </div>
+      
+      <!-- Step 2 -->
+      <div class="bg-white rounded-xl p-8 shadow hover:shadow-lg transition">
+        <img src="https://source.unsplash.com/100x100/?project,work" alt="Step 2" class="mb-4 mx-auto">
+        <h3 class="text-2xl font-semibold mb-2">2. Take Projects & Tasks</h3>
+        <p>Browse available tasks, internships, or live projects. Apply or participate directly and complete them to earn rewards or stipends.</p>
+      </div>
+      
+      <!-- Step 3 -->
+      <div class="bg-white rounded-xl p-8 shadow hover:shadow-lg transition">
+        <img src="https://source.unsplash.com/100x100/?money,success" alt="Step 3" class="mb-4 mx-auto">
+        <h3 class="text-2xl font-semibold mb-2">3. Get Paid & Grow</h3>
+        <p>Receive payments, rewards, or certificates for completed work. Build your portfolio and increase your earning potential.</p>
+      </div>
+
+    </div>
+    
+    <button onclick="openForm()"
+            class="mt-12 bg-green-500 text-white px-10 py-4 rounded-full font-bold hover:bg-green-600 transition">
+      Get Started 🚀
+    </button>
+  </div>
+</section>
+
+
+
+<section id="join-us" class="py-24 bg-cover bg-center text-white text-center" 
+         style="background-image: url('https://source.unsplash.com/1600x600/?success,career');">
+  <div class="bg-black bg-opacity-70 py-20 px-6 rounded-lg max-w-4xl mx-auto">
+    <h2 class="text-5xl font-extrabold mb-6 text-yellow-400 drop-shadow-lg">
+      Ready to Start Your Journey?
+    </h2>
+    <p class="text-lg mb-10 text-gray-200 leading-relaxed">
+      Join <span class="font-semibold text-yellow-300">Sarvakshetra</span> today and take the first step towards your dream career.  
+      Fill the form, and our team will reach out to guide you personally.
+    </p>
+    <button onclick="openForm()" 
+            class="bg-gradient-to-r from-yellow-400 to-orange-500 text-black font-bold px-10 py-4 text-lg rounded-full shadow-2xl hover:from-yellow-500 hover:to-orange-600 transition-transform transform hover:scale-105">
+      🚀 Join Now
+    </button>
+  </div>
+</section>
+
+
+<!-- Popup Form -->
+<div id="joinForm" class="fixed inset-0 hidden bg-black/30 backdrop-blur-sm flex justify-center items-center z-50">
+  <div class="bg-white p-8 rounded-xl w-full max-w-lg shadow-lg relative">
+    
+    <!-- Heading -->
+    <h3 class="text-2xl font-bold mb-6 text-center text-gray-800">Join Sarvakshetra</h3>
+    
+    <form method="POST" action="/join-us/store" class="space-y-4">
+      @csrf
+      <!-- Input Fields -->
+      <input type="text" name="name" placeholder="Full Name"
+             class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" required>
+      
+      <input type="email" name="email" placeholder="Email Address"
+             class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" required>
+      
+      <input type="text" name="phone" placeholder="Phone Number"
+             class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400">
+      
+      <textarea name="message" placeholder="Tell us about your interest..." rows="4"
+                class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+      
+      <!-- Buttons -->
+      <div class="space-y-3">
+        <button type="submit"
+                class="w-full bg-blue-600 text-white py-3 rounded-md font-medium hover:bg-blue-700 transition">
+          Submit
+        </button>
+        
+        <button type="button" onclick="closeForm()"
+                class="w-full bg-gray-100 text-gray-700 py-3 rounded-md font-medium hover:bg-gray-200 transition">
+          Cancel
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  function openForm() {
+    document.getElementById('joinForm').classList.remove('hidden');
+    document.body.classList.add('overflow-hidden'); // Stop background scroll
+  }
+
+  function closeForm() {
+    document.getElementById('joinForm').classList.add('hidden');
+    document.body.classList.remove('overflow-hidden'); // Enable background scroll
+  }
+</script>
+
+
+
+
 
 
 </body>

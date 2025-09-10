@@ -10,7 +10,7 @@
             </div>
             <div class="login_wrapper_content">
                 <h4>{{__('common.Sign Up Details')}}</h4>
-                <form action="{{route('register')}}" method="POST" id="regForm">
+                <form action="{{route('register')}}" method="POST" id="regForm" autocomplete="off">
                     @csrf
                     <input type="hidden" name="is_lms_signup" value="1">
                     <div class="row">

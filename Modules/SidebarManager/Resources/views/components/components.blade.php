@@ -3,8 +3,8 @@
 
 
     @push('styles')
-        <link href="{{asset('backend/vendors/nestable/jquery.nestable.min.css')}}" rel="stylesheet">
-        <link href="{{asset('modules/sidebarmanager/css/sidebar.css')}}" rel="stylesheet">
+        <link href="{{asset('public/backend/vendors/nestable/jquery.nestable.min.css')}}" rel="stylesheet">
+        <link href="{{asset('Modules/SidebarManager/Resources/assets/css/sidebar.css')}}" rel="stylesheet">
 
     @endpush
 
@@ -162,8 +162,8 @@
 
 
     @push('scripts')
-        <script src="{{asset('backend/vendors/nestable/jquery.nestable.min.js')}}"></script>
-        <script src="{{asset('modules/sidebarmanager/js/sidebar.js')}}"></script>
+        <script src="{{asset('public/backend/vendors/nestable/jquery.nestable.min.js')}}"></script>
+        <script src="{{asset('Modules/SidebarManager/Resources/assets/js/sidebar.js')}}"></script>
     @endpush
 
 

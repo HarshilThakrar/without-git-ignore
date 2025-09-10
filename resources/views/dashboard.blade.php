@@ -3,7 +3,6 @@
     <link rel="stylesheet" href="{{asset('backend/css/daterangepicker.css')}}">
 @endpush
 @section('mainContent')
-
     <section class="sms-breadcrumb mb-10 white-box">
         <div class="container-fluid p-0">
             <div class="d-flex flex-wrap justify-content-between">
@@ -11,11 +10,8 @@
             </div>
         </div>
     </section>
-
     <div class="container-fluid p-0">
-
         <div class="row row-gap-4 mt-0">
-
             @if (permissionCheck('dashboard.number_of_student'))
                 <div class="col-md-6 col-lg-4 col-xl-3">
                     <a href="#" class="d-block">
@@ -32,8 +28,6 @@
                     </a>
                 </div>
             @endif
-
-
             @if (permissionCheck('dashboard.number_of_instructor'))
                 <div class="col-md-6 col-lg-4 col-xl-3">
                     <a href="#" class="d-block">
@@ -66,7 +60,6 @@
                     </a>
                 </div>
             @endif
-
             @if (permissionCheck('dashboard.number_of_enrolled'))
                 <div class="col-md-6 col-lg-4 col-xl-3">
                     <a href="#" class="d-block">
@@ -100,7 +93,6 @@
                         </a>
                     </div>
                 @endif
-
                 @if (permissionCheck('dashboard.total_revenue'))
                     <div class="col-md-6 col-lg-4 col-xl-3">
                         <a href="#" class="d-block">
@@ -133,7 +125,6 @@
                         </a>
                     </div>
                 @endif
-
                 @if (permissionCheck('dashboard.total_enrolled_this_month'))
                     <div class="col-md-6 col-lg-4 col-xl-3">
                         <a href="#" class="d-block">
@@ -150,7 +141,6 @@
                         </a>
                     </div>
                 @endif
-
                 <div class="container-fluid">
                     <div class="row row-gap-4">
                         @if (permissionCheck('dashboard.monthly_income'))
@@ -225,18 +215,14 @@
                                 </div>
                             </div>
                         @endif
-
                         @if(isModuleActive('CPD'))
                             <div class="col-xl-4 col-lg-6 col-md-6">
                                 <div class="white_box chart_box">
                                     <div class="main-title d-md-flex justify-content-between">
                                         <h3 class="mb-0 mr-30 mb_xs_15px mb_sm_20px">
                                             {{__('cpd.CPD')}} {{translatedNumber(date('Y'))}}</h3>
-
                                         <ul class="d-flex float-end">
-
                                             <li>
-
                                                 <a href="{{route('cpd.cpdGraph-export')}}"
                                                    class="primary-btn small fix-gr-bg">
                                                     <span class="ti-download pe-2"></span>
@@ -245,7 +231,6 @@
                                             </li>
                                         </ul>
                                     </div>
-
                                     <div class="">
                                         <div class="chartjs-size-monitor">
                                             <div class="chartjs-size-monitor-expand">
@@ -260,9 +245,7 @@
                                 </div>
                             </div>
                         @endif
-
                         @if (permissionCheck('dashboard.daily_wise_enroll'))
-
                             <div class="col-xl-4 col-lg-6 col-md-6">
                                 <div class="white_box chart_box">
                                     <div class="white_box_tittle list_header">
@@ -309,7 +292,6 @@
                                             <label class="text-nowrap"
                                                    for="userLoginChartByDays14">{{__('dashboard.Last 14 Days')}}</label>
                                         </div>
-
                                         <div class="col-md-3 mb-3 mb-lg-0">
                                             <input type="radio"
                                                    class="common-radio userLoginChartByDays"
@@ -319,8 +301,6 @@
                                             <label class="text-nowrap"
                                                    for="userLoginChartByDays30">{{__('dashboard.Last 30 Days')}}</label>
                                         </div>
-
-
                                         <div class="col-md-3 mb-3 mb-lg-0">
                                             <input type="radio"
                                                    class="common-radio "
@@ -329,7 +309,6 @@
                                                    value="custom">
                                             <label class="text-nowrap"
                                                    for="userLoginChartByDaysCustom">{{__('dashboard.Others')}}</label>
-
                                             <input type="text" class="form-control userLoginChartDateRange"
                                                    name="userLoginChartByDaysDateRange" id="userLoginDayChartDateRange"
                                                    value="{{date('m/d/Y')}} - {{date('m/d/Y')}}"/>
@@ -366,7 +345,6 @@
                                             <label class="text-nowrap"
                                                    for="userLoginChartByTime14">{{__('dashboard.Last 14 Days')}}</label>
                                         </div>
-
                                         <div class="col-md-3 mb-3 mb-lg-0">
                                             <input type="radio"
                                                    class="common-radio userLoginChartByTime"
@@ -376,8 +354,6 @@
                                             <label class="text-nowrap"
                                                    for="userLoginChartByTime30">{{__('dashboard.Last 30 Days')}}</label>
                                         </div>
-
-
                                         <div class="col-md-3 mb-3 mb-lg-0">
                                             <input type="radio"
                                                    class="common-radio "
@@ -386,7 +362,6 @@
                                                    value="custom">
                                             <label class="text-nowrap"
                                                    for="userLoginChartByTimeCustom">{{__('dashboard.Others')}}</label>
-
                                             <input type="text" class="form-control userLoginChartDateRange"
                                                    name="userLoginTimeChartDateRange" id="userLoginTimeChartDateRange"
                                                    value="{{date('m/d/Y')}} - {{date('m/d/Y')}}"/>
@@ -402,11 +377,8 @@
                 </div>
             @endif
         </div>
-
         {{-- <div class="row justify-content-center">
-
         </div> --}}
-
         <div class="row row-gap-4">
             @if (permissionCheck('dashboard.total_student_by_each_course'))
             <div class="col-lg-6">
@@ -425,7 +397,6 @@
                             </thead>
                             <tbody>
                             @foreach ($allCourses->where('type',1) as $key =>$course)
-
                                 <tr>
                                     <th scope="row">
                                         <a target="_blank"
@@ -436,7 +407,6 @@
                                     <td>{{@$course->user->name}}</td>
                                     <td>{{@translatedNumber($course->enrolls->count())}}</td>
                                 </tr>
-
                             @endforeach
                             @if(count($allCourses->where('type',1))==0)
                                 <tr>
@@ -502,10 +472,7 @@
                 </div>
             @endif
         </div>
-
     </div>
-
-
     @if(count($badges)!=0)
         <div class="row row-gap-4 justify-content-center mt-20">
             <div class="col-lg-12">
@@ -513,9 +480,7 @@
                     <div class="white_box_tittle list_header">
                         <h4>{{__('frontend.Upcoming Badge')}}</h4>
                     </div>
-
                     <div class="dashboard_badge_carousel owl-carousel overflow-hidden" id="badge_carousel">
-
                         @foreach($badges as $type)
                             @foreach($type->take(1) as  $badge)
                                 <div class="dashboard_badge_item text-center">
@@ -549,8 +514,6 @@
                                 </div>
                             @endforeach
                         @endforeach
-
-
                     </div>
                 </div>
             </div>

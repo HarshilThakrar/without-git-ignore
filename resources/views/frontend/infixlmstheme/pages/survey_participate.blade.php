@@ -1,6 +1,6 @@
 @extends(theme('layouts.dashboard_master'))
 @section('title')
-    {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('survey.Survey')}}
+    {{Settings('site_title')  ? Settings('site_title')  : ''}} | {{__('survey.Survey')}}
 @endsection
 @section('css')
     <link href="{{asset('backend/css/summernote-bs4.min.css')}}{{assetVersion()}}" rel="stylesheet">

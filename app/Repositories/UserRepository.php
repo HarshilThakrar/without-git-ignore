@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
-use Modules\Affiliate\Repositories\AffiliateRepository;
+// use Modules\Affiliate\Repositories\AffiliateRepository;
 use Modules\Coupons\Entities\UserWiseCoupon;
 use Modules\CourseSetting\Entities\Course;
 use Modules\CourseSetting\Entities\CourseEnrolled;

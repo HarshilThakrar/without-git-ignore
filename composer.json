@@ -49,7 +49,7 @@
         "milon/barcode": "^11.0",
         "mollie/laravel-mollie": "*",
         "myclabs/php-enum": "^1.8",
-        "nwidart/laravel-modules": "^11.1",
+        "nwidart/laravel-modules": "^12.0",
         "omnipay/paypal": "^3.0",
         "omnipay/stripe": "^3.1",
         "paytm/js-checkout": "dev-master",

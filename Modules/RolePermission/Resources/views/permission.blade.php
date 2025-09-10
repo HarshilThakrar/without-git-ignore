@@ -1,6 +1,6 @@
 @extends('backend.master')
 @push('styles')
-    <link rel="stylesheet" href="{{asset('backend/css/role_module_style.css')}}">
+    <link rel="stylesheet" href="{{asset('public/backend/css/role_module_style.css')}}">
 @endpush
 @section('mainContent')
     <style>
@@ -85,7 +85,7 @@
     </div>
 @endsection
 @push('scripts')
-    <script src="{{asset('backend/js/permission.js')}}"></script>
+    <script src="{{asset('public/backend/js/permission.js')}}"></script>
     <script>
         let token = $('meta[name="csrf-token"]').attr('content');
 

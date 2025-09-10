@@ -3,13 +3,13 @@
 @extends(theme('layouts.master'))
 
 @section('title')
-    {{ Settings('site_title') ? Settings('site_title') : 'Infix LMS' }} | {{ __('Our Learners') }}
+    {{ Settings('site_title') ? Settings('site_title') : '' }} | {{ __('Our Learners') }}
 @endsection
 
 @section('css')
     <style>
         /* Custom CSS for companies page */
-    </style>
+    </style> 
 @endsection
 
 @section('js')

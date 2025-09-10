@@ -1,6 +1,6 @@
 @extends(theme('layouts.master'))
 @section('title')
-    {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('forum.Forum')}}
+    {{Settings('site_title')  ? Settings('site_title')  : ''}} | {{__('forum.Forum')}}
 @endsection
 @section('css')
     <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/forum.css')}}{{assetVersion()}}">

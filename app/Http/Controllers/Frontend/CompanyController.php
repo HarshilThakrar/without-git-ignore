@@ -7,18 +7,9 @@ use Illuminate\Http\Request;
 
 class CompanyController extends Controller
 {
-    public function index(Request $request)
+    public function index()
     {
-        try {
-            return view('frontend.infixlmstheme.pages.companies'); // companies.blade.php
-        } catch (\Exception $e) {
-            GettingError(
-                $e->getMessage(),
-                url()->current(),
-                request()->ip(),
-                request()->userAgent()
-            );
-        }
+        return view('frontend.infixlmstheme.pages.companies');
     }
 
     public function howitwork(Request $request)

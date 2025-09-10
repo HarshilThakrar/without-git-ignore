@@ -1,7 +1,7 @@
 <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/sections/homepage_v7.css')}}">
 <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/homepageV7/header-v7.css')}}">
 
- <style>
+<style>
     .heading-category-dropdown ul {
         max-height: calc(100vh - 100px);
         overflow: auto;
@@ -19,6 +19,81 @@
         position: fixed;
         right: auto !important;
     }
+    
+    /* New styles for signup dropdown */
+    .signup-dropdown {
+        position: relative;
+        display: inline-block;
+    }
+    
+    .signup-dropdown-content {
+        display: none;
+        position: absolute;
+        right: 0;
+        background-color: #fff;
+        min-width: 200px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1000;
+        border-radius: 5px;
+        overflow: hidden;
+    }
+    
+    .signup-dropdown-content a {
+        color: #333;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+        border-bottom: 1px solid #f1f1f1;
+        transition: background-color 0.3s;
+    }
+    
+    .signup-dropdown-content a:last-child {
+        border-bottom: none;
+    }
+    
+    .signup-dropdown-content a:hover {
+        background-color: #f8f9fa;
+    }
+    
+    .signup-dropdown:hover .signup-dropdown-content {
+        display: block;
+    }
+    
+    .signup-btn-with-dropdown {
+        position: relative;
+        padding-right: 20px !important;
+    }
+    
+    .signup-btn-with-dropdown::after {
+        font-size: 10px;
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    
+    @media (max-width: 991px) {
+        .signup-dropdown-content {
+            position: static;
+            box-shadow: none;
+            display: none;
+            margin-top: 10px;
+        }
+        
+        .signup-dropdown.active .signup-dropdown-content {
+            display: block;
+        }
+        
+        .signup-btn-with-dropdown::after {
+            content: "►";
+            right: 15px;
+        }
+        
+        .signup-dropdown.active .signup-btn-with-dropdown::after {
+            content: "▼";
+        }
+    }
 </style>
 
 <header class="heading" id="{{Settings('fixed_navbar_in_frontend')!='no'?'sticky-header':''}}">
@@ -28,11 +103,24 @@
                 <div class="d-flex align-items-center justify-content-between">
                     <div class="d-flex align-items-center">
                         <a href="{{url('/')}}" class="heading-logo d-block">
-                            <img src="{{getLogoImage(Settings('logo') )}}" class="home d-block" alt="Infix LMS">
+                            <img src="{{getLogoImage(Settings('logo') )}}" class="home d-block" alt="">
                         </a>
                     </div>
                         <nav class="d-none d-lg-block">
                             <ul class="heading-nav">
+                                <li class="dropdown">
+                                    <a href="{{ route('our-services') }}">Our Services</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="{{ route('our-services') }}">All Services</a></li>
+                                        <li><a href="{{ route('our-services.why-choose') }}">Why Choose Us</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="{{ route('partner.companies') }}">Partner Companies</a>
+                                </li>
+                                <li>
+                                    <a href="{{ route('colleges') }}">Colleges</a>
+                                </li>
                                 @if(isset($menus))
                                     @foreach($menus->where('parent_id',null) as $menu)
                                         @php
@@ -199,32 +287,23 @@
                                 <!-- cart end -->
                             @endif
 
-                            <!-- <div class="position-relative heading-search-form d-lg-none">
-                                <button class="p-0 rounded-circle heading-search">
-                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
-                                         xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" clip-rule="evenodd"
-                                              d="M2.33341 8.1665C2.33341 4.94484 4.94509 2.33317 8.16675 2.33317C11.3884 2.33317 14.0001 4.94484 14.0001 8.1665C14.0001 9.73813 13.3786 11.1646 12.3679 12.2135C12.3394 12.2354 12.312 12.2595 12.2858 12.2856C12.2597 12.3117 12.2357 12.3391 12.2137 12.3677C11.1648 13.3783 9.73837 13.9998 8.16675 13.9998C4.94509 13.9998 2.33341 11.3882 2.33341 8.1665ZM12.8482 14.0264L12.2858 13.4641C11.9865 13.1648 11.9625 12.6944 12.2137 12.3677C12.2661 12.3172 12.3175 12.2658 12.3679 12.2135C12.6947 11.9622 13.165 11.9863 13.4643 12.2856L14.0267 12.8479C13.6787 13.283 13.2832 13.6784 12.8482 14.0264ZM12.8482 14.0264L15.9108 17.0891C16.2363 17.4145 16.7639 17.4145 17.0893 17.0891C17.4148 16.7637 17.4148 16.236 17.0893 15.9106L14.0267 12.8479C15.053 11.5649 15.6667 9.93735 15.6667 8.1665C15.6667 4.02437 12.3089 0.666504 8.16675 0.666504C4.02461 0.666504 0.666748 4.02437 0.666748 8.1665C0.666748 12.3086 4.02461 15.6665 8.16675 15.6665C9.93759 15.6665 11.5651 15.0528 12.8482 14.0264Z"
-                                              fill="currentColor"></path>
-                                        <path
-                                            d="M12.2858 13.4641L12.8482 14.0264C13.2832 13.6784 13.6787 13.283 14.0267 12.8479L13.4643 12.2856C13.165 11.9863 12.6947 11.9622 12.3679 12.2135C12.3175 12.2658 12.2661 12.3172 12.2137 12.3677C11.9625 12.6944 11.9865 13.1648 12.2858 13.4641Z"
-                                            fill="currentColor"></path>
-                                    </svg>
-                                </button>
-                                <div class="form-box mb-0 position-absolute">
-                                    <input type="search" class="form-control" placeholder="Type here...">
-                                </div>
-                            </div> -->
                             @guest()
                                 <a href="{{route('login')}}"
                                    class="secondary-btn border-0 fw-normal d-none d-lg-inline-block">
                                     {{__('common.Login')}}
                                 </a>
                                 @if(Settings('student_reg')==1 && saasPlanCheck('student')==false)
-                                    <a href="{{route('register')}}"
-                                       class="primary-btn border-0 fw-normal d-none d-lg-inline-block">
-                                        {{__('common.Sign Up')}}
-                                    </a>
+                                    <div class="signup-dropdown d-none d-lg-inline-block">
+                                        <a href="{{route('register')}}"
+                                           class="primary-btn border-0 fw-normal signup-btn-with-dropdown">
+                                            {{__('common.Sign Up')}}
+                                        </a>
+                                        <div class="signup-dropdown-content">
+                                            <a href="{{route('register')}}?type=student">{{__('common.Student')}}</a>
+                                            <a href="{{route('expert.register')}}?type=expert">{{__('Expert')}}</a>
+                                            <a href="{{route('company.register')}}">{{__('Company')}}</a>
+                                        </div>
+                                    </div>
                                 @endif
                             @endguest
                             @auth()
@@ -297,13 +376,25 @@
 <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
     <div class="offcanvas-header d-flex justify-content-between">
         <a href="{{url('/')}}" class="heading-logo d-block">
-            <img src="{{getLogoImage(Settings('logo') )}}" alt="Infix LMS">
+            <img src="{{getLogoImage(Settings('logo') )}}" alt="">
         </a>
         <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
     <div class="offcanvas-body">
         <ul class="heading-nav">
-
+            <li class="dropdown">
+                <a href="{{ route('our-services') }}">Our Services</a>
+                <ul class="dropdown-menu">
+                    <li><a href="{{ route('our-services') }}">All Services</a></li>
+                    <li><a href="{{ route('our-services.why-choose') }}">Why Choose Us</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="{{ route('partner.companies') }}">Partner Companies</a>
+            </li>
+            <li>
+                <a href="{{ route('colleges') }}">Colleges</a>
+            </li>
             @if(isset($menus))
                 @foreach($menus->where('parent_id',null) as $menu)
                     @php
@@ -407,16 +498,22 @@
                         <span>{{__('frontend.Login')}}</span>
                     </a>
                     @if(Settings('student_reg')==1 && saasPlanCheck('student')==false)
-
-                        <a href="{{route('register')}}" class="primary-btn border-0">
-                            <svg width="17" height="20" viewBox="0 0 17 20" fill="none"
-                                 xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M13.7531 11.9975C14.9954 11.9975 16.0023 13.0044 16.0023 14.2468V14.8223C16.0023 15.7167 15.6827 16.5817 15.1011 17.2612C13.5314 19.095 11.1439 20 7.99791 20C4.85146 20 2.46502 19.0947 0.898441 17.2601C0.318577 16.5811 0 15.7174 0 14.8245V14.2468C0 13.0044 1.00703 11.9975 2.24927 11.9975H13.7531ZM13.7531 13.4977H2.24927C1.83561 13.4977 1.50027 13.8331 1.50027 14.2468V14.8245C1.50027 15.3603 1.69141 15.8785 2.03933 16.2858C3.29286 17.7538 5.25909 18.4997 7.99791 18.4997C10.7367 18.4997 12.7047 17.7538 13.9614 16.2856C14.3103 15.8779 14.5021 15.3589 14.5021 14.8223V14.2468C14.5021 13.8331 14.1667 13.4977 13.7531 13.4977ZM7.99791 0C10.7598 0 12.9988 2.23898 12.9988 5.00089C12.9988 7.76282 10.7598 10.0018 7.99791 10.0018C5.23597 10.0018 2.997 7.76282 2.997 5.00089C2.997 2.23898 5.23597 0 7.99791 0ZM7.99791 1.50027C6.06457 1.50027 4.49726 3.06756 4.49726 5.00089C4.49726 6.93424 6.06457 8.50154 7.99791 8.50154C9.93126 8.50154 11.4985 6.93424 11.4985 5.00089C11.4985 3.06756 9.93126 1.50027 7.99791 1.50027Z"
-                                    fill="currentColor"></path>
-                            </svg>
-                            <span>{{__('frontend.Sign Up')}}</span>
-                        </a>
+                        <div class="signup-dropdown">
+                            <a href="{{route('register')}}" class="primary-btn border-0 signup-btn-with-dropdown">
+                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M13.7531 11.9975C14.9954 11.9975 16.0023 13.0044 16.0023 14.2468V14.8223C16.0023 15.7167 15.6827 16.5817 15.1011 17.2612C13.5314 19.095 11.1439 20 7.99791 20C4.85146 20 2.46502 19.0947 0.898441 17.2601C0.318577 16.5811 0 15.7174 0 14.8245V14.2468C0 13.0044 1.00703 11.9975 2.24927 11.9975H13.7531ZM13.7531 13.4977H2.24927C1.83561 13.4977 1.50027 13.8331 1.50027 14.2468V14.8245C1.50027 15.3603 1.69141 15.8785 2.03933 16.2858C3.29286 17.7538 5.25909 18.4997 7.99791 18.4997C10.7367 18.4997 12.7047 17.7538 13.9614 16.2856C14.3103 15.8779 14.5021 15.3589 14.5021 14.8223V14.2468C14.5021 13.8331 14.1667 13.4977 13.7531 13.4977ZM7.99791 0C10.7598 0 12.9988 2.23898 12.9988 5.00089C12.9988 7.76282 10.7598 10.0018 7.99791 10.0018C5.23597 10.0018 2.997 7.76282 2.997 5.00089C2.997 2.23898 5.23597 0 7.99791 0ZM7.99791 1.50027C6.06457 1.50027 4.49726 3.06756 4.49726 5.00089C4.49726 6.93424 6.06457 8.50154 7.99791 8.50154C9.93126 8.50154 11.4985 6.93424 11.4985 5.00089C11.4985 3.06756 9.93126 1.50027 7.99791 1.50027Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                                <span>{{__('frontend.Sign Up')}}</span>
+                            </a>
+                            <div class="signup-dropdown-content">
+                                <a href="{{route('register')}}?type=student">{{__('common.Student')}}</a>
+                                <a href="{{route('register')}}?type=expert">{{__('common.Expert')}}</a>
+                                <a href="{{route('company.register')}}">{{__('common.Company')}}</a>
+                            </div>
+                        </div>
                     @endif
                 </li>
             @endguest
@@ -442,7 +539,7 @@
                               d="M19.32,6.979a.828.828,0,0,1-.592-.246L14.674,2.68A.837.837,0,0,1,15.858,1.5l4.053,4.05a.842.842,0,0,1,0,1.184A.857.857,0,0,1,19.32,6.979Z"
                               transform="translate(1.53)" fill="currentColor"></path>
                         <path id="Path_3942" data-name="Path 3942"
-                              d="M22.415,11.243H4.32A3.006,3.006,0,0,1,2,10.606a3.246,3.246,0,0,1-.75-2.434C1.25,5.1,3.494,5.1,4.565,5.1h17.37c1.072,0,3.315,0,3.315,3.071A3.229,3.229,0,0,1,24.5,10.6,2.768,2.768,0,0,1,22.415,11.243ZM4.565,9.568H22.191c.5.011.971.011,1.127-.145.078-.078.246-.346.246-1.251,0-1.262-.313-1.4-1.641-1.4H4.565c-1.328,0-1.641.134-1.641,1.4,0,.9.179,1.172.246,1.251a2.246,2.246,0,0,0,1.13.145Z"
+                              d="M22.415,11.243H4.32A3.006,3.006,0,0,1,2,10.606a3.246,3.246,0,0,1-.75-2.434C1.25,5.1,3.494,5.1,4.565,5.1h17.37c1.072,0,3.315,0,3.315,3.071A3.229,3.229,0,0,1,24.5,10.6A2.768,2.768,0,0,1,22.415,11.243ZM4.565,9.568H22.191c.5.011.971.011,1.127-.145.078-.078.246-.346.246-1.251,0-1.262-.313-1.4-1.641-1.4H4.565c-1.328,0-1.641.134-1.641,1.4,0,.9.179,1.172.246,1.251a2.246,2.246,0,0,0,1.13.145Z"
                               transform="translate(0 0.449)" fill="currentColor"></path>
                         <path id="Path_3943" data-name="Path 3943"
                               d="M9.847,18.889a.844.844,0,0,1-.837-.837V14.087a.837.837,0,1,1,1.675,0v3.964a.836.836,0,0,1-.838.838Z"
@@ -460,7 +557,7 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                     <g id="profile-circle" transform="translate(-1.25 -1.25)">
                         <path id="Path_3931" data-name="Path 3931"
-                              d="M12.6,14.466h-.19a4.454,4.454,0,1,1,.223,0Zm-.134-7.323a2.825,2.825,0,1,0-.112,5.648.938.938,0,0,1,.257,0,2.826,2.826,0,0,0-.145-5.648Z"
+                              d="M12.6,14.466h-.19a4.454,4.454,0,1,1,.223,0Zm-.134-7.323a2.825,2.825,0,1,0-.112,5.648,.938.938,0,0,1,.257,0,2.826,2.826,0,0,0-.145-5.648Z"
                               transform="translate(0.783 0.492)" fill="currentColor"></path>
                         <path id="Path_3932" data-name="Path 3932"
                               d="M12.872,23.687a11.956,11.956,0,0,1-8.093-3.148.843.843,0,0,1-.268-.7,4.921,4.921,0,0,1,2.344-3.483,11.748,11.748,0,0,1,12.033,0,4.942,4.942,0,0,1,2.344,3.483.8.8,0,0,1-.268.7,11.956,11.956,0,0,1-8.092,3.148ZM6.264,19.612a10.3,10.3,0,0,0,13.217,0,3.629,3.629,0,0,0-1.529-1.875,10.1,10.1,0,0,0-10.169,0,3.6,3.6,0,0,0-1.519,1.875Z"
@@ -489,6 +586,14 @@
                     $('#showCateDrop').find('i').addClass('ti-angle-down').removeClass('ti-angle-up')
                 }
             })
+            
+            // Mobile signup dropdown toggle
+            $('.signup-btn-with-dropdown').on('click', function(e) {
+                if ($(window).width() < 992) {
+                    e.preventDefault();
+                    $(this).closest('.signup-dropdown').toggleClass('active');
+                }
+            });
         })
     }());
 

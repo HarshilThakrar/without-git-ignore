@@ -1,7 +1,50 @@
 <script>
     function confirm_modal(delete_url) {
-        jQuery('#confirm-delete').modal('show', {backdrop: 'static'});
-        document.getElementById('delete_link').setAttribute('href', delete_url);
+        console.log('Delete URL:', delete_url);
+        // Use Bootstrap 5 modal API
+        var modalElement = document.getElementById('confirm-delete');
+        var modal = new bootstrap.Modal(modalElement);
+        modal.show();
+        
+        // Set the delete link href
+        var deleteLink = document.getElementById('delete_link');
+        deleteLink.setAttribute('href', delete_url);
+        
+        // Add click event listener to delete button
+        deleteLink.onclick = function(e) {
+            e.preventDefault();
+            console.log('Delete button clicked, sending AJAX request to:', delete_url);
+            
+            // AJAX request to delete
+            fetch(delete_url, {
+                method: 'DELETE',
+                headers: {
+                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Delete response:', data);
+                if (data.success) {
+                    // Close modal
+                    var modal = bootstrap.Modal.getInstance(document.getElementById('confirm-delete'));
+                    modal.hide();
+                    
+                    // Reload page or remove row
+                    location.reload();
+                } else {
+                    alert('Error: ' + (data.message || 'Failed to delete'));
+                }
+            })
+            .catch(error => {
+                console.error('Delete error:', error);
+                alert('Error deleting service');
+            });
+        };
+        
+        console.log('Modal shown, delete link set to:', delete_url);
     }
 </script>
 
@@ -21,7 +64,7 @@
                     <div class="mt-40 d-flex justify-content-between">
                         <button type="button" class="primary-btn tr-bg"
                                 data-bs-dismiss="modal">{{__('common.Cancel')}}</button>
-                        <a id="delete_link" class="primary-btn semi_large2 fix-gr-bg">{{__('common.Delete')}}</a>
+                        <a id="delete_link" class="primary-btn semi_large2 fix-gr-bg" href="#">{{__('common.Delete')}}</a>
 
                         <a id="deletingButton" class="primary-btn semi_large2 fix-gr-bg d-none">
                             {{ __('common.Updating') }} ....

@@ -1,7 +1,7 @@
 
 @extends(theme('layouts.master'))
 @section('title')
-    {{ Settings('site_title') ? Settings('site_title') : 'Infix LMS' }} | {{ __('Intern| How it works') }}
+    {{ Settings('site_title') ? Settings('site_title') : '' }} | {{ __('Intern| How it works') }}
 @endsection
 <!doctype html>
 <html lang="en-US" prefix="og: https://ogp.me/ns#" class="no-js">

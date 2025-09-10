@@ -6,7 +6,7 @@
 
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>
-        {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}}
+        {{Settings('site_title')  ? Settings('site_title')  : 'Sarvakshetra'}}
     </title>
     <!-- Google / Search Engine Tags -->
     <meta itemprop="name" content="{{ Settings('site_name')  }}">
@@ -155,6 +155,26 @@
         });
     }, 0);
 </script>
+<script>
+    $(document).ready(function () {
+        // Scroll event
+        $(window).scroll(function () {
+            if ($(this).scrollTop() > 200) {
+                $('#back-top').fadeIn();
+            } else {
+                $('#back-top').fadeOut();
+            }
+        });
+
+        // Click event to scroll top
+        $('#back-top a').click(function (e) {
+            e.preventDefault();
+            $('html, body').animate({scrollTop: 0}, 600);
+            return false;
+        });
+    });
+</script>
+
 {!! Toastr::message() !!}
 @stack('js')
 </body>

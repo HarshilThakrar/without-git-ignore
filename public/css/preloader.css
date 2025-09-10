@@ -28,7 +28,6 @@
     top: 50%;
     margin-left: -50px;
     left: 50%;
-    animation: speeder 0.4s linear infinite;
 }
 
 .body > span {

@@ -4,11 +4,11 @@ use App\Http\Controllers\StoreGoogleAnalyticsClientIdController;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 use App\Models\FrontPage;
+
 use App\Http\Controllers\Company\Auth\CompanyRegisterController;
 
 
 Route::get('/placement-support', function () {
-    // Load page based on slug and active status
     $page = FrontPage::where('slug', '/placement-support')
         ->where('status', 1)
         ->when(function () {
@@ -18,8 +18,7 @@ Route::get('/placement-support', function () {
         })
         ->firstOrFail();
 
-    // Decode JSON fields (assuming multilingual content)
-    $locale = app()->getLocale(); // e.g. 'en', 'hi'
+    $locale = app()->getLocale();
 if (is_string($page->title)) {
     $page->title = json_decode($page->title, true);
 }
@@ -61,13 +60,11 @@ Route::group(['namespace' => 'Frontend'], function () {
     Route::get('/', 'FrontendHomeController@index')->name('frontendHomePage');
 
     Route::get('/get-courses-by-category/{category_id}', 'EdumeFrontendThemeController@getCourseByCategory')->name('getCourseByCategory');
-    //wetech theme controller
     Route::get('/wetech/{route_name}', 'WeTechFrontendThemeController@route')->name('weTechController');
 
     Route::get('/offline', 'WebsiteController@offline')->name('offline');
     Route::get('/app-mode', 'WebsiteController@onlyAppMode')->name('onlyAppMode');
 
-//    Route::get('/footer/page/{slug}', 'WebsiteController@page')->name('dynamic.page');
     Route::get('/about-us', 'WebsiteController@aboutData')->name('about');
     Route::get('/contact-us', 'WebsiteController@contact')->name('contact');
     Route::post('/contact-submit', 'WebsiteController@contactMsgSubmit')->name('contactMsgSubmit');
@@ -79,10 +76,12 @@ Route::group(['namespace' => 'Frontend'], function () {
     Route::get('instructorDetails/{id}/{name}', 'InstructorController@instructorDetails')->name('instructorDetails');
 
     Route::get('placement-partners', 'PlacementPartnersController@index')->name('placement.partners');
+    Route::get('partner-companies', 'PartnerCompaniesController@index')->name('partner.companies');
+    Route::get('colleges', 'CollegesController@index')->name('colleges');
 
     Route::get('our-services', 'OurServicesController@index')->name('our-services');
 
-    Route::get('companies', 'CompanyController@index')->name('companies');
+    
     
     Route::get('companies/how-it-works', 'CompanyController@howitwork')->name('companies.howitwork');
 
@@ -342,6 +341,11 @@ Route::group(['namespace' => 'Admin', 'prefix' => 'admin', 'as' => 'admin.', 'mi
     Route::post('/get-user-data/{id}', 'AdminController@getUserDate')->name('getUserDate');
     Route::post('remove-image', 'AdminController@removeImageByAjax')->name('removeImageByAjax');
 
+    // Services Routes
+    Route::resource('services', 'ServicesController')->middleware('RoutePermissionCheck:admin.services');
+    Route::get('services/{service}/toggle-status', 'ServicesController@toggleStatus')->name('services.toggle-status')->middleware('RoutePermissionCheck:admin.services.toggle-status');
+    Route::get('services/{service}/toggle-featured', 'ServicesController@toggleFeatured')->name('services.toggle-featured')->middleware('RoutePermissionCheck:admin.services.toggle-featured');
+
 
     Route::get('/reveune-list', 'AdminController@reveuneList')->name('reveuneList')->middleware('RoutePermissionCheck:admin.reveuneList');
     Route::get('/reveuneListInstructor', 'AdminController@reveuneListInstructor')->name('reveuneListInstructor')->middleware('RoutePermissionCheck:admin.reveuneListInstructor');
@@ -380,6 +384,7 @@ Route::group(['namespace' => 'Admin', 'prefix' => 'refund', 'as' => 'refund.', '
     Route::post('reject', 'RefundController@reject')->name('reject');
 
 });
+
 
 
 Route::group(['namespace' => 'Admin', 'prefix' => 'course', 'as' => 'course.', 'middleware' => ['auth', 'admin']], function () {
@@ -584,3 +589,8 @@ Route::group(['prefix' => 'company', 'as' => 'company.'], function() {
 
 Route::get('tasks', 'Frontend\TaskController@readSomeTasks')->name('tasks.list');
 
+Route::get('tasksystem', 'Frontend\TaskController@index')->name('tasksystem');
+
+Route::get('portfolio', 'Frontend\PortfolioController@index')->name('portfolio');
+
+Route::get('expert/register', 'Auth\ExpertController@index')->name('expert.register');

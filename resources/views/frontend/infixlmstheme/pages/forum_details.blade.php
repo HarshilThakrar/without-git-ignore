@@ -1,6 +1,6 @@
 @extends(theme('layouts.master'))
 @section('title')
-    {{Settings('site_title')  ? Settings('site_title')  : 'Infix LMS'}} | {{__('forum.Forum')}}
+    {{Settings('site_title')  ? Settings('site_title')  : 'Sarvakshetra'}} | {{__('forum.Forum')}}
 @endsection
 @section('css')
     <link rel="stylesheet" href="{{asset('frontend/infixlmstheme/css/forum.css')}}{{assetVersion()}}">
@@ -48,7 +48,6 @@
             width: 100%;
         }
     </style>
-    <!-- fourm_area::start  -->
     <div class="fourm_area section_spacing4">
         <div class="container">
             <div class="row">
@@ -150,7 +149,6 @@
                                                                 <div class="studentProfileThumb"
                                                                      style="background-image: url('{{getProfileImage($reply->user->image,$reply->user->name)}}');margin: 0"></div>
                                                             </div>
-                                                            <!-- user_hover_card ::start -->
                                                             <div class="user_hover_card">
                                                                 <div class="user_card_top">
                                                             <span>
@@ -181,7 +179,6 @@
                                                                     </p>
                                                                 </div>
                                                             </div>
-                                                            <!-- user_hover_card ::end -->
                                                         </div>
                                                         <div class="forum_head_text">
                                                             <h3>{{$reply->user->name}}</h3>
@@ -190,7 +187,7 @@
                                                         </div>
                                                     </div>
                                                     <div
-                                                        class="forum_body multi-collapse collapse show reply_{{$reply->id}}"
+                                                        class="forum_body multi-collapse  reply_{{$reply->id}}"
                                                         id="show_reply_{{$reply->id}}">
                                                         <p> {!! @$reply->reply !!}</p>
                                                     </div>
@@ -291,7 +288,6 @@
                                                                         <div class="studentProfileThumb"
                                                                              style="background-image: url('{{getProfileImage($second_reply->user->image,$second_reply->user->name)}}');margin: 0"></div>
                                                                     </div>
-                                                                    <!-- user_hover_card ::start -->
                                                                     <div class="user_hover_card">
                                                                         <div class="user_card_top">
                                                             <span>
@@ -321,7 +317,6 @@
                                                                             </p>
                                                                         </div>
                                                                     </div>
-                                                                    <!-- user_hover_card ::end -->
                                                                 </div>
                                                                 <div class="forum_head_text">
                                                                     <h3>{{$second_reply->user->name}}</h3>
@@ -553,7 +548,6 @@
             </div>
         </div>
     </div>
-    <!-- fourm_area::end  -->
 
 
     @if($errors->any())

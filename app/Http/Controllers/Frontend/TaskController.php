@@ -4,13 +4,23 @@ namespace App\Http\Controllers\Frontend;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
-use App\Models\Task;
 
 class TaskController extends Controller
 {
-    public function readSomeTasks()
+    /**
+     * Show the Task System page.
+     *
+     * @return \Illuminate\View\View
+     */
+    public function index()
     {
-        $tasks = Task::latest()->take(5)->get(); // Get latest 5 tasks
-        return view('frontend.infixlmstheme.pages.tasks-list', compact('tasks'));
+        // Yaha pe aap data database se fetch kar sakte ho
+        // Example: $tasks = Task::all();
+
+        // Abhi simple view return kar raha hu
+        return view('frontend.infixlmstheme.pages.tasksystem', [
+            'title' => 'Task Management System',
+            // 'tasks' => $tasks  // future ke liye
+        ]);
     }
 }

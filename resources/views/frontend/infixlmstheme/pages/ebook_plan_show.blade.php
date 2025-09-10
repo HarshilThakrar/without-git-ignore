@@ -1,6 +1,6 @@
 @extends(theme('layouts.master'))
 @section('title')
-    {{ Settings('site_title') ? Settings('site_title') : 'Infix LMS' }} | {{ __('membership.Ebook Plan') }}
+    {{ Settings('site_title') ? Settings('site_title') : '' }} | {{ __('membership.Ebook Plan') }}
 @endsection
 @section('css')
     <link rel="stylesheet" href="{{ asset('frontend/infixlmstheme/css/class_details.css') }}{{assetVersion()}}"/>

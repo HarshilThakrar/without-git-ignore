@@ -1,6 +1,6 @@
 @extends(theme('layouts.master'))
 @section('title')
-    {{ Settings('site_title') ? Settings('site_title') : 'Infix LMS' }} | {{ __('frontend.placement_partners') }}
+    {{ Settings('site_title') ? Settings('site_title') : '' }} | {{ __('frontend.placement_partners') }}
 @endsection
 @section('css')
     <style>

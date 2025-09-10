@@ -11,7 +11,7 @@
             </div>
             <div class="login_wrapper_content">
                 <h4>{{__('Company Registration')}}</h4>
-                <form action="{{route('company.register.post')}}" method="POST" id="regForm" enctype="multipart/form-data">
+                <form action="{{route('company.register.post')}}" method="POST" id="regForm" enctype="multipart/form-data" autocomplete="off">
                     @csrf
                     <div class="row">
                         <div class="col-12 mt_20">

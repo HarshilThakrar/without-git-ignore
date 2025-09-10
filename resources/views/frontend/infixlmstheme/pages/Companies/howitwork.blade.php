@@ -2,7 +2,7 @@
 @extends(theme('layouts.master'))
 
 @section('title')
-    {{ Settings('site_title') ? Settings('site_title') : 'Infix LMS' }} | {{ __('Companies|how it works') }}
+    {{ Settings('site_title') ? Settings('site_title') : '' }} | {{ __('Companies|how it works') }}
 @endsection
 
 @section('css')

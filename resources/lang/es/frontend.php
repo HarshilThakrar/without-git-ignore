@@ -212,7 +212,7 @@ return [
 "to your account" => "a su cuenta",
 "Welcome back. Please login" => "Bienvenido de vuelta. Inicie sesión",
 "Don’t have an account" => "No tener una cuenta",
-"Welcome to Infix LMS" => "Bienvenido a Infix LMS",
+"Welcome to Sarvakshetra" => "Bienvenido a Sarvakshetra",
 "Learning Management System" => "Sistema de gestión del aprendizaje",
 "Excellence" => "Excelencia",
 "Community" => "Comunidad",

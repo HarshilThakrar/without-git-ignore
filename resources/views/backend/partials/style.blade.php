@@ -28,6 +28,45 @@
 
 @stack('styles')
 
+<!-- Fix underline issue for all links -->
+<style>
+/* Fix underline issue for all links */
+a {
+    text-decoration: none !important;
+}
+
+a:hover {
+    text-decoration: none !important;
+}
+
+/* Fix sidebar links specifically */
+#sidebar a {
+    text-decoration: none !important;
+}
+
+#sidebar a:hover {
+    text-decoration: none !important;
+}
+
+/* Fix admin panel links */
+.admin-visitor-area a {
+    text-decoration: none !important;
+}
+
+.admin-visitor-area a:hover {
+    text-decoration: none !important;
+}
+
+/* Fix dropdown links */
+.dropdown-menu a {
+    text-decoration: none !important;
+}
+
+.dropdown-menu a:hover {
+    text-decoration: none !important;
+}
+</style>
+
 
 
 

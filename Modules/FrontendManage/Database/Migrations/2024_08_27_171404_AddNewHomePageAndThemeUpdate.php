@@ -82,7 +82,7 @@ class AddNewHomePageAndThemeUpdate extends Migration
     data-type="component-text"
     data-preview="' . themeAsset('img/snippets/preview/home/7.jpg') . '"
     data-aoraeditor-title="HomePage Default" data-aoraeditor-categories="Home Page">
-       <link rel="stylesheet" href="'.asset('frontend/infixlmstheme/css/sections/homepage_v7.css').'">
+       <link rel="stylesheet" href="'.themeAsset('css/sections/homepage_v7.css').'">
         <style>
             :root {
                 --system_primary_gredient1: #660AFB;
